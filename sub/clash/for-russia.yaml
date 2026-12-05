@@ -1,0 +1,432 @@
+# Subscription by vpnkeys.me (https://vpnkeys.me/sub/clash/for-russia)
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+proxies:
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: 6b8f273de0a8
+      name: "\U0001F6E1️ Белый список РФ #01 • VLESS (1836ms)"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
+        short-id: 93dc5bd3c245edc3
+      server: 196.242.10.64
+      servername: 00a70eg.il1.safetunn.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    - client-fingerprint: firefox
+      name: "\U0001F6E1️ Белый список РФ #02 • VLESS (2530ms)"
+      network: xhttp
+      port: 443
+      reality-opts:
+        public-key: jPYbl56h3reQ4aEkz9aITViMgn2YuFFcRc53ZrBWLi0
+        short-id: a47bf9147238841e
+      server: 6576a2x.nl28.nodegate.club
+      servername: 6576a2x.nl28.nodegate.club
+      tls: true
+      type: vless
+      udp: true
+      uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+    - name: "\U0001F6E1️ Белый список РФ #03 • VLESS (599ms)"
+      network: ws
+      port: 443
+      server: 185.178.208.167
+      servername: edge-ingest.cyou
+      tls: true
+      type: vless
+      udp: true
+      uuid: b883936e-4bf5-4e11-ada5-06e55f5bb8b6
+      ws-opts:
+        headers:
+            Host: edge-ingest.cyou
+        path: /catalog/loyalty/watch
+    - grpc-opts:
+        grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+      name: "\U0001F6E1️ Белый список РФ #04 • VLESS (3235ms)"
+      network: grpc
+      port: 443
+      server: 104.21.17.239
+      servername: 1.55-p1.kdns.fr
+      tls: true
+      type: vless
+      udp: true
+      uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: grpc
+      name: "\U0001F6E1️ Белый список РФ #05 • VLESS (1933ms)"
+      network: grpc
+      port: 445
+      reality-opts:
+        public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+        short-id: ""
+      server: 46.243.234.101
+      servername: passport.yandex.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 37af0181-5598-4aad-a040-d926bcb65757
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #06 • VLESS (815ms)"
+      network: tcp
+      port: 2109
+      reality-opts:
+        public-key: 4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI
+        short-id: 11f303a9ff001d7c
+      server: 84.23.52.53
+      servername: 59e3e5.relay-edge.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: 396c8904-49bf-4d4f-828e-ce86298e19f6
+    - client-fingerprint: firefox
+      name: "\U0001F6E1️ Белый список РФ #07 • VLESS (1842ms)"
+      network: xhttp
+      port: 444
+      reality-opts:
+        public-key: 0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M
+        short-id: a1b2c3d4
+      server: 168.113.184.192
+      servername: ads.x5.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 835854ab-6aa9-4f7e-8ac9-22ce704b7022
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #08 • VLESS (1010ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+        short-id: aac3e885ab704d81
+      server: 45.32.126.249
+      servername: www.microsoft.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: google.storage.v2.Storage
+      name: "\U0001F6E1️ Белый список РФ #09 • VLESS (600ms)"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
+        short-id: 70c20a2f5a7d542e
+      server: 82.202.182.49
+      servername: h9.smart-life.agency
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4068c8a6-e0c2-4788-b2f2-5f1d3eb65b15
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #10 • VLESS (609ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+        short-id: 187fa174c9540a27
+      server: d6ae3ft.pl4.nodegate.club
+      servername: d6ae3ft.pl4.nodegate.club
+      tls: true
+      type: vless
+      udp: true
+      uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #11 • VLESS (890ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+        short-id: 8b8dd8a1c0c468d3
+      server: 48.102.48.94
+      servername: ch.primarymaster.online
+      tls: true
+      type: vless
+      udp: true
+      uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: api
+      name: "\U0001F6E1️ Белый список РФ #12 • VLESS (545ms)"
+      network: grpc
+      port: 8443
+      reality-opts:
+        public-key: IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks
+        short-id: ""
+      server: 132.243.167.204
+      servername: chatgpt.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 96c05d38-f509-4968-8970-4a11918983ec
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #13 • VLESS (1403ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
+        short-id: d5f229ca5b84385c
+      server: 79.182.39.180
+      servername: cdn-us.floweb.club
+      tls: true
+      type: vless
+      udp: true
+      uuid: eb49d7c0-b97f-470a-86eb-323587467980
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: 929bd1552ca3
+      name: "\U0001F6E1️ Белый список РФ #14 • VLESS (3730ms)"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+        short-id: fc8e5fe34703dbb7
+      server: a5f590g.nl9.hopnode.icu
+      servername: a5f590g.nl9.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #15 • VLESS (3599ms)"
+      network: tcp
+      port: 8443
+      reality-opts:
+        public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
+        short-id: 80658c8c412c90a1
+      server: 185.181.61.35
+      servername: no1.nfnpx.online
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    - name: "\U0001F6E1️ Белый список РФ #16 • VLESS (1675ms)"
+      network: ws
+      port: 443
+      server: 104.21.33.59
+      servername: jp3.yohototo.top
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+      ws-opts:
+        headers:
+            Host: jp3.yohototo.top
+        path: /tyxyws
+    - auth: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+      name: "\U0001F6E1️ Белый список РФ #17 • HYSTERIA2 (371ms)"
+      password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+      port: 443
+      server: 209.33.171.73
+      sni: counterorder.newbuzideas.org
+      type: hysteria2
+    - flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #18 • VLESS (350ms)"
+      network: tcp
+      port: 8443
+      server: 196.240.125.20
+      servername: api-v1-6b10251e.vmagnum.win
+      tls: true
+      type: vless
+      udp: true
+      uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+    - name: "\U0001F6E1️ Белый список РФ #19 • VLESS (3449ms)"
+      network: xhttp
+      port: 443
+      server: 212.233.120.96
+      servername: a7db48c8.ferrin.uk
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7db48c8-f072-4dac-ac17-32eb6f04d11d
+    - name: "\U0001F6E1️ Белый список РФ #20 • VLESS (2222ms)"
+      network: xhttp
+      port: 443
+      server: 91.215.41.72
+      servername: 5k7bjl.edge-assets.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+    - grpc-opts:
+        grpc-service-name: ""
+      name: "\U0001F6E1️ Белый список РФ #21 • VLESS (383ms)"
+      network: grpc
+      port: 443
+      server: 217.60.147.54
+      servername: 217.60.147.54
+      tls: true
+      type: vless
+      udp: true
+      uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #22 • VLESS (312ms)"
+      network: tcp
+      port: 23545
+      reality-opts:
+        public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+        short-id: 4c9499e6fc251e0c
+      server: 45.15.186.177
+      servername: fi-1.udpstream.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
+    - auth: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
+      name: "\U0001F6E1️ Белый список РФ #23 • HYSTERIA2 (1568ms)"
+      password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
+      port: 40000
+      server: genshin-v4-italy.damaoooo.com
+      sni: genshin-v4-italy.damaoooo.com
+      type: hysteria2
+proxy-groups:
+    - name: PROXY
+      proxies:
+        - "\U0001F6E1️ АВТО-БАЛАНСИР • Для России и Белых списков"
+        - "\U0001F6E1️ Белые списки РФ"
+        - "\U0001F30D ВЫБОР ЛОКАЦИИ"
+        - FALLBACK
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (1836ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (2530ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (599ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (3235ms)"
+        - "\U0001F6E1️ Белый список РФ #05 • VLESS (1933ms)"
+        - "\U0001F6E1️ Белый список РФ #06 • VLESS (815ms)"
+        - "\U0001F6E1️ Белый список РФ #07 • VLESS (1842ms)"
+        - "\U0001F6E1️ Белый список РФ #08 • VLESS (1010ms)"
+        - "\U0001F6E1️ Белый список РФ #09 • VLESS (600ms)"
+        - "\U0001F6E1️ Белый список РФ #10 • VLESS (609ms)"
+        - "\U0001F6E1️ Белый список РФ #11 • VLESS (890ms)"
+        - "\U0001F6E1️ Белый список РФ #12 • VLESS (545ms)"
+        - "\U0001F6E1️ Белый список РФ #13 • VLESS (1403ms)"
+        - "\U0001F6E1️ Белый список РФ #14 • VLESS (3730ms)"
+        - "\U0001F6E1️ Белый список РФ #15 • VLESS (3599ms)"
+        - "\U0001F6E1️ Белый список РФ #16 • VLESS (1675ms)"
+        - "\U0001F6E1️ Белый список РФ #17 • HYSTERIA2 (371ms)"
+        - "\U0001F6E1️ Белый список РФ #18 • VLESS (350ms)"
+        - "\U0001F6E1️ Белый список РФ #19 • VLESS (3449ms)"
+        - "\U0001F6E1️ Белый список РФ #20 • VLESS (2222ms)"
+        - "\U0001F6E1️ Белый список РФ #21 • VLESS (383ms)"
+        - "\U0001F6E1️ Белый список РФ #22 • VLESS (312ms)"
+        - "\U0001F6E1️ Белый список РФ #23 • HYSTERIA2 (1568ms)"
+      type: select
+    - interval: 300
+      name: "\U0001F6E1️ АВТО-БАЛАНСИР • Для России и Белых списков"
+      proxies:
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (1836ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (2530ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (599ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (3235ms)"
+        - "\U0001F6E1️ Белый список РФ #05 • VLESS (1933ms)"
+        - "\U0001F6E1️ Белый список РФ #06 • VLESS (815ms)"
+        - "\U0001F6E1️ Белый список РФ #07 • VLESS (1842ms)"
+        - "\U0001F6E1️ Белый список РФ #08 • VLESS (1010ms)"
+        - "\U0001F6E1️ Белый список РФ #09 • VLESS (600ms)"
+        - "\U0001F6E1️ Белый список РФ #10 • VLESS (609ms)"
+        - "\U0001F6E1️ Белый список РФ #11 • VLESS (890ms)"
+        - "\U0001F6E1️ Белый список РФ #12 • VLESS (545ms)"
+        - "\U0001F6E1️ Белый список РФ #13 • VLESS (1403ms)"
+        - "\U0001F6E1️ Белый список РФ #14 • VLESS (3730ms)"
+        - "\U0001F6E1️ Белый список РФ #15 • VLESS (3599ms)"
+        - "\U0001F6E1️ Белый список РФ #16 • VLESS (1675ms)"
+        - "\U0001F6E1️ Белый список РФ #17 • HYSTERIA2 (371ms)"
+        - "\U0001F6E1️ Белый список РФ #18 • VLESS (350ms)"
+        - "\U0001F6E1️ Белый список РФ #19 • VLESS (3449ms)"
+        - "\U0001F6E1️ Белый список РФ #20 • VLESS (2222ms)"
+        - "\U0001F6E1️ Белый список РФ #21 • VLESS (383ms)"
+        - "\U0001F6E1️ Белый список РФ #22 • VLESS (312ms)"
+        - "\U0001F6E1️ Белый список РФ #23 • HYSTERIA2 (1568ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F6E1️ Белые списки РФ"
+      proxies:
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (1836ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (2530ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (599ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (3235ms)"
+        - "\U0001F6E1️ Белый список РФ #05 • VLESS (1933ms)"
+        - "\U0001F6E1️ Белый список РФ #06 • VLESS (815ms)"
+        - "\U0001F6E1️ Белый список РФ #07 • VLESS (1842ms)"
+        - "\U0001F6E1️ Белый список РФ #08 • VLESS (1010ms)"
+        - "\U0001F6E1️ Белый список РФ #09 • VLESS (600ms)"
+        - "\U0001F6E1️ Белый список РФ #10 • VLESS (609ms)"
+        - "\U0001F6E1️ Белый список РФ #11 • VLESS (890ms)"
+        - "\U0001F6E1️ Белый список РФ #12 • VLESS (545ms)"
+        - "\U0001F6E1️ Белый список РФ #13 • VLESS (1403ms)"
+        - "\U0001F6E1️ Белый список РФ #14 • VLESS (3730ms)"
+        - "\U0001F6E1️ Белый список РФ #15 • VLESS (3599ms)"
+        - "\U0001F6E1️ Белый список РФ #16 • VLESS (1675ms)"
+        - "\U0001F6E1️ Белый список РФ #17 • HYSTERIA2 (371ms)"
+        - "\U0001F6E1️ Белый список РФ #18 • VLESS (350ms)"
+        - "\U0001F6E1️ Белый список РФ #19 • VLESS (3449ms)"
+        - "\U0001F6E1️ Белый список РФ #20 • VLESS (2222ms)"
+        - "\U0001F6E1️ Белый список РФ #21 • VLESS (383ms)"
+        - "\U0001F6E1️ Белый список РФ #22 • VLESS (312ms)"
+        - "\U0001F6E1️ Белый список РФ #23 • HYSTERIA2 (1568ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - name: "\U0001F30D ВЫБОР ЛОКАЦИИ"
+      proxies:
+        - DIRECT
+      type: select
+    - interval: 300
+      name: FALLBACK
+      proxies:
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (1836ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (2530ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (599ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (3235ms)"
+        - "\U0001F6E1️ Белый список РФ #05 • VLESS (1933ms)"
+        - "\U0001F6E1️ Белый список РФ #06 • VLESS (815ms)"
+        - "\U0001F6E1️ Белый список РФ #07 • VLESS (1842ms)"
+        - "\U0001F6E1️ Белый список РФ #08 • VLESS (1010ms)"
+        - "\U0001F6E1️ Белый список РФ #09 • VLESS (600ms)"
+        - "\U0001F6E1️ Белый список РФ #10 • VLESS (609ms)"
+        - "\U0001F6E1️ Белый список РФ #11 • VLESS (890ms)"
+        - "\U0001F6E1️ Белый список РФ #12 • VLESS (545ms)"
+        - "\U0001F6E1️ Белый список РФ #13 • VLESS (1403ms)"
+        - "\U0001F6E1️ Белый список РФ #14 • VLESS (3730ms)"
+        - "\U0001F6E1️ Белый список РФ #15 • VLESS (3599ms)"
+        - "\U0001F6E1️ Белый список РФ #16 • VLESS (1675ms)"
+        - "\U0001F6E1️ Белый список РФ #17 • HYSTERIA2 (371ms)"
+        - "\U0001F6E1️ Белый список РФ #18 • VLESS (350ms)"
+        - "\U0001F6E1️ Белый список РФ #19 • VLESS (3449ms)"
+        - "\U0001F6E1️ Белый список РФ #20 • VLESS (2222ms)"
+        - "\U0001F6E1️ Белый список РФ #21 • VLESS (383ms)"
+        - "\U0001F6E1️ Белый список РФ #22 • VLESS (312ms)"
+        - "\U0001F6E1️ Белый список РФ #23 • HYSTERIA2 (1568ms)"
+      type: fallback
+      url: http://cp.cloudflare.com/generate_204
+rules:
+    - DOMAIN-SUFFIX,ru,DIRECT
+    - DOMAIN-SUFFIX,su,DIRECT
+    - DOMAIN-SUFFIX,xn--p1ai,DIRECT
+    - DOMAIN-KEYWORD,yandex,DIRECT
+    - DOMAIN-KEYWORD,vk,DIRECT
+    - DOMAIN-KEYWORD,sberbank,DIRECT
+    - DOMAIN-KEYWORD,tbank,DIRECT
+    - DOMAIN-KEYWORD,gosuslugi,DIRECT
+    - DOMAIN-KEYWORD,mos,DIRECT
+    - DOMAIN-KEYWORD,kinopoisk,DIRECT
+    - GEOIP,RU,DIRECT
+    - GEOIP,private,DIRECT,no-resolve
+    - MATCH,PROXY

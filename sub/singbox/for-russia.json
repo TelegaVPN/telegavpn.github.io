@@ -1,0 +1,615 @@
+{
+  "outbounds": [
+    {
+      "default": "Auto-Best",
+      "outbounds": [
+        "Auto-Best",
+        "🛡️ Белые списки РФ",
+        "🛡️ Белый список РФ #01 • VLESS (1836ms)",
+        "🛡️ Белый список РФ #02 • VLESS (2530ms)",
+        "🛡️ Белый список РФ #03 • VLESS (599ms)",
+        "🛡️ Белый список РФ #04 • VLESS (3235ms)",
+        "🛡️ Белый список РФ #05 • VLESS (1933ms)",
+        "🛡️ Белый список РФ #06 • VLESS (815ms)",
+        "🛡️ Белый список РФ #07 • VLESS (1842ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1010ms)",
+        "🛡️ Белый список РФ #09 • VLESS (600ms)",
+        "🛡️ Белый список РФ #10 • VLESS (609ms)",
+        "🛡️ Белый список РФ #11 • VLESS (890ms)",
+        "🛡️ Белый список РФ #12 • VLESS (545ms)",
+        "🛡️ Белый список РФ #13 • VLESS (1403ms)",
+        "🛡️ Белый список РФ #14 • VLESS (3730ms)",
+        "🛡️ Белый список РФ #15 • VLESS (3599ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1675ms)",
+        "🛡️ Белый список РФ #17 • HYSTERIA2 (371ms)",
+        "🛡️ Белый список РФ #18 • VLESS (350ms)",
+        "🛡️ Белый список РФ #19 • VLESS (3449ms)",
+        "🛡️ Белый список РФ #20 • VLESS (2222ms)",
+        "🛡️ Белый список РФ #21 • VLESS (383ms)",
+        "🛡️ Белый список РФ #22 • VLESS (307ms)",
+        "🛡️ Белый список РФ #23 • VLESS (312ms)",
+        "🛡️ Белый список РФ #24 • HYSTERIA2 (1568ms)"
+      ],
+      "tag": "proxy",
+      "type": "selector"
+    },
+    {
+      "interval": "300s",
+      "outbounds": [
+        "🛡️ Белый список РФ #01 • VLESS (1836ms)",
+        "🛡️ Белый список РФ #02 • VLESS (2530ms)",
+        "🛡️ Белый список РФ #03 • VLESS (599ms)",
+        "🛡️ Белый список РФ #04 • VLESS (3235ms)",
+        "🛡️ Белый список РФ #05 • VLESS (1933ms)",
+        "🛡️ Белый список РФ #06 • VLESS (815ms)",
+        "🛡️ Белый список РФ #07 • VLESS (1842ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1010ms)",
+        "🛡️ Белый список РФ #09 • VLESS (600ms)",
+        "🛡️ Белый список РФ #10 • VLESS (609ms)",
+        "🛡️ Белый список РФ #11 • VLESS (890ms)",
+        "🛡️ Белый список РФ #12 • VLESS (545ms)",
+        "🛡️ Белый список РФ #13 • VLESS (1403ms)",
+        "🛡️ Белый список РФ #14 • VLESS (3730ms)",
+        "🛡️ Белый список РФ #15 • VLESS (3599ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1675ms)",
+        "🛡️ Белый список РФ #17 • HYSTERIA2 (371ms)",
+        "🛡️ Белый список РФ #18 • VLESS (350ms)",
+        "🛡️ Белый список РФ #19 • VLESS (3449ms)",
+        "🛡️ Белый список РФ #20 • VLESS (2222ms)",
+        "🛡️ Белый список РФ #21 • VLESS (383ms)",
+        "🛡️ Белый список РФ #22 • VLESS (307ms)",
+        "🛡️ Белый список РФ #23 • VLESS (312ms)",
+        "🛡️ Белый список РФ #24 • HYSTERIA2 (1568ms)"
+      ],
+      "tag": "Auto-Best",
+      "tolerance": 50,
+      "type": "urltest",
+      "url": "https://cp.cloudflare.com/generate_204"
+    },
+    {
+      "interval": "300s",
+      "outbounds": [
+        "🛡️ Белый список РФ #01 • VLESS (1836ms)",
+        "🛡️ Белый список РФ #02 • VLESS (2530ms)",
+        "🛡️ Белый список РФ #03 • VLESS (599ms)",
+        "🛡️ Белый список РФ #04 • VLESS (3235ms)",
+        "🛡️ Белый список РФ #05 • VLESS (1933ms)",
+        "🛡️ Белый список РФ #06 • VLESS (815ms)",
+        "🛡️ Белый список РФ #07 • VLESS (1842ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1010ms)",
+        "🛡️ Белый список РФ #09 • VLESS (600ms)",
+        "🛡️ Белый список РФ #10 • VLESS (609ms)",
+        "🛡️ Белый список РФ #11 • VLESS (890ms)",
+        "🛡️ Белый список РФ #12 • VLESS (545ms)",
+        "🛡️ Белый список РФ #13 • VLESS (1403ms)",
+        "🛡️ Белый список РФ #14 • VLESS (3730ms)",
+        "🛡️ Белый список РФ #15 • VLESS (3599ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1675ms)",
+        "🛡️ Белый список РФ #17 • HYSTERIA2 (371ms)",
+        "🛡️ Белый список РФ #18 • VLESS (350ms)",
+        "🛡️ Белый список РФ #19 • VLESS (3449ms)",
+        "🛡️ Белый список РФ #20 • VLESS (2222ms)",
+        "🛡️ Белый список РФ #21 • VLESS (383ms)",
+        "🛡️ Белый список РФ #22 • VLESS (307ms)",
+        "🛡️ Белый список РФ #23 • VLESS (312ms)",
+        "🛡️ Белый список РФ #24 • HYSTERIA2 (1568ms)"
+      ],
+      "tag": "🛡️ Белые списки РФ",
+      "tolerance": 50,
+      "type": "urltest",
+      "url": "https://cp.cloudflare.com/generate_204"
+    },
+    {
+      "server": "196.242.10.64",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #01 • VLESS (1836ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI",
+          "short_id": "93dc5bd3c245edc3"
+        },
+        "server_name": "00a70eg.il1.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "6b8f273de0a8",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    },
+    {
+      "server": "6576a2x.nl28.nodegate.club",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #02 • VLESS (2530ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "jPYbl56h3reQ4aEkz9aITViMgn2YuFFcRc53ZrBWLi0",
+          "short_id": "a47bf9147238841e"
+        },
+        "server_name": "6576a2x.nl28.nodegate.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    },
+    {
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #03 • VLESS (599ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge-ingest.cyou"
+      },
+      "transport": {
+        "headers": {
+          "Host": "edge-ingest.cyou"
+        },
+        "path": "/catalog/loyalty/watch",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "b883936e-4bf5-4e11-ada5-06e55f5bb8b6"
+    },
+    {
+      "server": "104.21.17.239",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #04 • VLESS (3235ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "1.55-p1.kdns.fr"
+      },
+      "transport": {
+        "service_name": "h7T8PrjRuTRhenY9KLDNo",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
+    },
+    {
+      "server": "46.243.234.101",
+      "server_port": 445,
+      "tag": "🛡️ Белый список РФ #05 • VLESS (1933ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
+        },
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "grpc",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "84.23.52.53",
+      "server_port": 2109,
+      "tag": "🛡️ Белый список РФ #06 • VLESS (815ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI",
+          "short_id": "11f303a9ff001d7c"
+        },
+        "server_name": "59e3e5.relay-edge.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    },
+    {
+      "server": "168.113.184.192",
+      "server_port": 444,
+      "tag": "🛡️ Белый список РФ #07 • VLESS (1842ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M",
+          "short_id": "a1b2c3d4"
+        },
+        "server_name": "ads.x5.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "835854ab-6aa9-4f7e-8ac9-22ce704b7022"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "45.32.126.249",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #08 • VLESS (1010ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk",
+          "short_id": "aac3e885ab704d81"
+        },
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "96288035-2526-4bc6-83f2-efbe3814d6c3"
+    },
+    {
+      "server": "82.202.182.49",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #09 • VLESS (600ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw",
+          "short_id": "70c20a2f5a7d542e"
+        },
+        "server_name": "h9.smart-life.agency",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "google.storage.v2.Storage",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "4068c8a6-e0c2-4788-b2f2-5f1d3eb65b15"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "d6ae3ft.pl4.nodegate.club",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #10 • VLESS (609ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0",
+          "short_id": "187fa174c9540a27"
+        },
+        "server_name": "d6ae3ft.pl4.nodegate.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "48.102.48.94",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #11 • VLESS (890ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY",
+          "short_id": "8b8dd8a1c0c468d3"
+        },
+        "server_name": "ch.primarymaster.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704"
+    },
+    {
+      "server": "132.243.167.204",
+      "server_port": 8443,
+      "tag": "🛡️ Белый список РФ #12 • VLESS (545ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks",
+          "short_id": ""
+        },
+        "server_name": "chatgpt.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "api",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "96c05d38-f509-4968-8970-4a11918983ec"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "79.182.39.180",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #13 • VLESS (1403ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0",
+          "short_id": "d5f229ca5b84385c"
+        },
+        "server_name": "cdn-us.floweb.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980"
+    },
+    {
+      "server": "a5f590g.nl9.hopnode.icu",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #14 • VLESS (3730ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ",
+          "short_id": "fc8e5fe34703dbb7"
+        },
+        "server_name": "a5f590g.nl9.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "929bd1552ca3",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "185.181.61.35",
+      "server_port": 8443,
+      "tag": "🛡️ Белый список РФ #15 • VLESS (3599ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ",
+          "short_id": "80658c8c412c90a1"
+        },
+        "server_name": "no1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    },
+    {
+      "server": "104.21.33.59",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #16 • VLESS (1675ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top"
+      },
+      "transport": {
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        },
+        "path": "/tyxyws",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    },
+    {
+      "password": "d283bbfe-d5cd-4576-bc1a-630a7a5ad829",
+      "server": "209.33.171.73",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #17 • HYSTERIA2 (371ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "counterorder.newbuzideas.org"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "196.240.125.20",
+      "server_port": 8443,
+      "tag": "🛡️ Белый список РФ #18 • VLESS (350ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b10251e.vmagnum.win"
+      },
+      "type": "vless",
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+    },
+    {
+      "server": "212.233.120.96",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #19 • VLESS (3449ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7db48c8.ferrin.uk"
+      },
+      "type": "vless",
+      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d"
+    },
+    {
+      "server": "91.215.41.72",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #20 • VLESS (2222ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "5k7bjl.edge-assets.ru"
+      },
+      "type": "vless",
+      "uuid": "9f0831c9-913f-42b4-aa6b-fe0cd728a152"
+    },
+    {
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #21 • VLESS (383ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "217.60.147.54"
+      },
+      "transport": {
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "144.31.179.230",
+      "server_port": 2053,
+      "tag": "🛡️ Белый список РФ #22 • VLESS (307ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y",
+          "short_id": "cc981b746a300649"
+        },
+        "server_name": "www.samsung.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "bd4b1b5e-bc2e-417c-8b42-5a4735beadab"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "45.15.186.177",
+      "server_port": 23545,
+      "tag": "🛡️ Белый список РФ #23 • VLESS (312ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
+          "short_id": "4c9499e6fc251e0c"
+        },
+        "server_name": "fi-1.udpstream.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b"
+    },
+    {
+      "password": "2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a",
+      "server": "genshin-v4-italy.damaoooo.com",
+      "server_port": 40000,
+      "tag": "🛡️ Белый список РФ #24 • HYSTERIA2 (1568ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "genshin-v4-italy.damaoooo.com"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "tag": "direct",
+      "type": "direct"
+    },
+    {
+      "tag": "block",
+      "type": "block"
+    },
+    {
+      "tag": "dns-out",
+      "type": "dns"
+    }
+  ],
+  "route": {
+    "auto_detect_interface": true,
+    "final": "proxy",
+    "rules": [
+      {
+        "outbound": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "geoip": [
+          "private"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geosite": [
+          "category-ru"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geoip": [
+          "ru"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "domain_suffix": [
+          ".ru",
+          ".su",
+          ".xn--p1ai",
+          "yandex.ru",
+          "yandex.net",
+          "ya.ru",
+          "vk.com",
+          "vk.ru",
+          "ok.ru",
+          "mail.ru",
+          "sberbank.ru",
+          "sber.ru",
+          "tbank.ru",
+          "tinkoff.ru",
+          "gosuslugi.ru",
+          "mos.ru",
+          "kinopoisk.ru",
+          "dzen.ru"
+        ],
+        "outbound": "direct"
+      }
+    ]
+  }
+}
