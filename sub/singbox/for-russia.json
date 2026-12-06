@@ -1,0 +1,558 @@
+{
+  "outbounds": [
+    {
+      "default": "Auto-Best",
+      "outbounds": [
+        "Auto-Best",
+        "🛡️ Белые списки РФ",
+        "🛡️ Белый список РФ #01 • VLESS (1991ms)",
+        "🛡️ Белый список РФ #02 • VLESS (935ms)",
+        "🛡️ Белый список РФ #03 • VLESS (950ms)",
+        "🛡️ Белый список РФ #04 • VLESS (380ms)",
+        "🛡️ Белый список РФ #05 • VLESS (2361ms)",
+        "🛡️ Белый список РФ #06 • VLESS (601ms)",
+        "🛡️ Белый список РФ #07 • HYSTERIA2 (695ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1411ms)",
+        "🛡️ Белый список РФ #09 • VLESS (2406ms)",
+        "🛡️ Белый список РФ #10 • VLESS (2860ms)",
+        "🛡️ Белый список РФ #11 • VLESS (527ms)",
+        "🛡️ Белый список РФ #12 • VLESS (1555ms)",
+        "🛡️ Белый список РФ #13 • VLESS (2318ms)",
+        "🛡️ Белый список РФ #14 • VLESS (2003ms)",
+        "🛡️ Белый список РФ #15 • VLESS (726ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1897ms)",
+        "🛡️ Белый список РФ #17 • VLESS (2586ms)",
+        "🛡️ Белый список РФ #18 • HYSTERIA2 (1009ms)",
+        "🛡️ Белый список РФ #19 • VLESS (1738ms)",
+        "🛡️ Белый список РФ #20 • HYSTERIA2 (1085ms)",
+        "🛡️ Белый список РФ #21 • HYSTERIA2 (1682ms)",
+        "🛡️ Белый список РФ #22 • HYSTERIA2 (1195ms)",
+        "🛡️ Белый список РФ #23 • HYSTERIA2 (1108ms)"
+      ],
+      "tag": "proxy",
+      "type": "selector"
+    },
+    {
+      "interval": "300s",
+      "outbounds": [
+        "🛡️ Белый список РФ #01 • VLESS (1991ms)",
+        "🛡️ Белый список РФ #02 • VLESS (935ms)",
+        "🛡️ Белый список РФ #03 • VLESS (950ms)",
+        "🛡️ Белый список РФ #04 • VLESS (380ms)",
+        "🛡️ Белый список РФ #05 • VLESS (2361ms)",
+        "🛡️ Белый список РФ #06 • VLESS (601ms)",
+        "🛡️ Белый список РФ #07 • HYSTERIA2 (695ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1411ms)",
+        "🛡️ Белый список РФ #09 • VLESS (2406ms)",
+        "🛡️ Белый список РФ #10 • VLESS (2860ms)",
+        "🛡️ Белый список РФ #11 • VLESS (527ms)",
+        "🛡️ Белый список РФ #12 • VLESS (1555ms)",
+        "🛡️ Белый список РФ #13 • VLESS (2318ms)",
+        "🛡️ Белый список РФ #14 • VLESS (2003ms)",
+        "🛡️ Белый список РФ #15 • VLESS (726ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1897ms)",
+        "🛡️ Белый список РФ #17 • VLESS (2586ms)",
+        "🛡️ Белый список РФ #18 • HYSTERIA2 (1009ms)",
+        "🛡️ Белый список РФ #19 • VLESS (1738ms)",
+        "🛡️ Белый список РФ #20 • HYSTERIA2 (1085ms)",
+        "🛡️ Белый список РФ #21 • HYSTERIA2 (1682ms)",
+        "🛡️ Белый список РФ #22 • HYSTERIA2 (1195ms)",
+        "🛡️ Белый список РФ #23 • HYSTERIA2 (1108ms)"
+      ],
+      "tag": "Auto-Best",
+      "tolerance": 50,
+      "type": "urltest",
+      "url": "https://cp.cloudflare.com/generate_204"
+    },
+    {
+      "interval": "300s",
+      "outbounds": [
+        "🛡️ Белый список РФ #01 • VLESS (1991ms)",
+        "🛡️ Белый список РФ #02 • VLESS (935ms)",
+        "🛡️ Белый список РФ #03 • VLESS (950ms)",
+        "🛡️ Белый список РФ #04 • VLESS (380ms)",
+        "🛡️ Белый список РФ #05 • VLESS (2361ms)",
+        "🛡️ Белый список РФ #06 • VLESS (601ms)",
+        "🛡️ Белый список РФ #07 • HYSTERIA2 (695ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1411ms)",
+        "🛡️ Белый список РФ #09 • VLESS (2406ms)",
+        "🛡️ Белый список РФ #10 • VLESS (2860ms)",
+        "🛡️ Белый список РФ #11 • VLESS (527ms)",
+        "🛡️ Белый список РФ #12 • VLESS (1555ms)",
+        "🛡️ Белый список РФ #13 • VLESS (2318ms)",
+        "🛡️ Белый список РФ #14 • VLESS (2003ms)",
+        "🛡️ Белый список РФ #15 • VLESS (726ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1897ms)",
+        "🛡️ Белый список РФ #17 • VLESS (2586ms)",
+        "🛡️ Белый список РФ #18 • HYSTERIA2 (1009ms)",
+        "🛡️ Белый список РФ #19 • VLESS (1738ms)",
+        "🛡️ Белый список РФ #20 • HYSTERIA2 (1085ms)",
+        "🛡️ Белый список РФ #21 • HYSTERIA2 (1682ms)",
+        "🛡️ Белый список РФ #22 • HYSTERIA2 (1195ms)",
+        "🛡️ Белый список РФ #23 • HYSTERIA2 (1108ms)"
+      ],
+      "tag": "🛡️ Белые списки РФ",
+      "tolerance": 50,
+      "type": "urltest",
+      "url": "https://cp.cloudflare.com/generate_204"
+    },
+    {
+      "server": "196.242.10.64",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #01 • VLESS (1991ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "5D7jMzwiQMNopsV1w_bitFWo5cqdHcmNpHjpMFcwwBU",
+          "short_id": "f391858b92a10bb6"
+        },
+        "server_name": "0028c4x.il1.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "188.225.32.127",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #02 • VLESS (935ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
+          "short_id": "ce680883ad484149"
+        },
+        "server_name": "bcw2jtya3m9.hat.yachts",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "513c64a2-4a42-4e21-aed5-174e0c76ba92"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "194.55.239.47",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #03 • VLESS (950ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "1WWCm1gHVrghowSVLWlBq_ofcJThgEYUclB1oR22bBg",
+          "short_id": "a870ef67d6260fa7"
+        },
+        "server_name": "empanel.injlab.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "1b156d72-7fdf-0050-94fa-a1c89624d845"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "3.253.19.74",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #04 • VLESS (380ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts",
+          "short_id": ""
+        },
+        "server_name": "www.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "fad6c240-14d0-47ce-9264-21c5f18689c1"
+    },
+    {
+      "server": "666c5ax.pl2.safetunn.shop",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #05 • VLESS (2361ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q",
+          "short_id": "46ec3354b646c793"
+        },
+        "server_name": "666c5ax.pl2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "82.202.157.57",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #06 • VLESS (601ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4",
+          "short_id": "7d9724c85fb9711a"
+        },
+        "server_name": "share.zhaopn.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c"
+    },
+    {
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "server": "se.alderfield.apruxdomain.xyz",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #07 • HYSTERIA2 (695ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "se.alderfield.apruxdomain.xyz"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "server": "185.178.208.140",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #08 • VLESS (1411ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "cubeland.top"
+      },
+      "transport": {
+        "headers": {
+          "Host": "cubeland.top"
+        },
+        "path": "/api/v2/client/session/connect",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "a9e2ac8b-4041-4444-9670-2a9208f590e5"
+    },
+    {
+      "server": "0.02o.ccwu.cc",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #09 • VLESS (2406ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "0.02o.ccwu.cc"
+      },
+      "type": "vless",
+      "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40"
+    },
+    {
+      "server": "168.113.142.147",
+      "server_port": 9443,
+      "tag": "🛡️ Белый список РФ #10 • VLESS (2860ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "vk109-edge.maxleshax.icu"
+      },
+      "transport": {
+        "headers": {
+          "Host": "vk109-edge.maxleshax.icu"
+        },
+        "path": "/edge/v1/connect",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "34a70261-c257-4abf-b381-f37126b3f1dd"
+    },
+    {
+      "server": "8.6.112.0",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #11 • VLESS (527ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl1.v2less.site"
+      },
+      "transport": {
+        "headers": {
+          "Host": "pl1.v2less.site"
+        },
+        "path": "/vless",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "2e52995e-daf9-55cf-8040-117616f60ef5"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "storage-finland.peregrine-sub.net",
+      "server_port": 25353,
+      "tag": "🛡️ Белый список РФ #12 • VLESS (1555ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+          "short_id": "664b92f5168dd1b4"
+        },
+        "server_name": "storage-finland.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "185.86.145.119",
+      "server_port": 10473,
+      "tag": "🛡️ Белый список РФ #13 • VLESS (2318ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "iivfHbIzC0lsTIlaJFsQeCwjW9UmvK2j24gBLI_Qazc",
+          "short_id": "7efc49a502088d31"
+        },
+        "server_name": "nl40.static-s3.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "6ce881ce-9281-4baf-baba-906bc9d52993"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "185.86.147.77",
+      "server_port": 10091,
+      "tag": "🛡️ Белый список РФ #14 • VLESS (2003ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg",
+          "short_id": "abcd"
+        },
+        "server_name": "185.86.147.77",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "46887939-0fc7-4353-b9b9-f1f97ab0630f"
+    },
+    {
+      "server": "48.102.143.93",
+      "server_port": 6443,
+      "tag": "🛡️ Белый список РФ #15 • VLESS (726ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk",
+          "short_id": "f4c2"
+        },
+        "server_name": "qyui.trumpvpn.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "9ff576a1-47c1-4739-9a6a-45dae0ab61b0"
+    },
+    {
+      "server": "185.86.147.204",
+      "server_port": 14443,
+      "tag": "🛡️ Белый список РФ #16 • VLESS (1897ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "ras.rtkdvbr.cc"
+      },
+      "transport": {
+        "headers": {
+          "Host": "ras.rtkdvbr.cc"
+        },
+        "path": "/euapws",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "066a520a-461e-4d5e-a1e9-d6cc43f36370"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "9.247.23.186",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #17 • VLESS (2586ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        },
+        "server_name": "crops-video.download",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4"
+    },
+    {
+      "password": "psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY",
+      "server": "49.12.106.247",
+      "server_port": 8443,
+      "tag": "🛡️ Белый список РФ #18 • HYSTERIA2 (1009ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "49.12.106.247"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "server": "104.21.33.59",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #19 • VLESS (1738ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top"
+      },
+      "transport": {
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        },
+        "path": "/tyxyws",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    },
+    {
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "server": "31.58.118.183",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #20 • HYSTERIA2 (1085ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "dc1.evilnet.lat"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
+      "server": "91.211.27.231",
+      "server_port": 42848,
+      "tag": "🛡️ Белый список РФ #21 • HYSTERIA2 (1682ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "91.211.27.231"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "server": "128.254.186.113",
+      "server_port": 13337,
+      "tag": "🛡️ Белый список РФ #22 • HYSTERIA2 (1195ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "dc48b8fd-4814-4a13-a7c7-5161b574a20f",
+      "server": "189.74.106.172",
+      "server_port": 54183,
+      "tag": "🛡️ Белый список РФ #23 • HYSTERIA2 (1108ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "outh.yandex-cloud.org"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "tag": "direct",
+      "type": "direct"
+    },
+    {
+      "tag": "block",
+      "type": "block"
+    },
+    {
+      "tag": "dns-out",
+      "type": "dns"
+    }
+  ],
+  "route": {
+    "auto_detect_interface": true,
+    "final": "proxy",
+    "rules": [
+      {
+        "outbound": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "geoip": [
+          "private"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geosite": [
+          "category-ru"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geoip": [
+          "ru"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "domain_suffix": [
+          ".ru",
+          ".su",
+          ".xn--p1ai",
+          "yandex.ru",
+          "yandex.net",
+          "ya.ru",
+          "vk.com",
+          "vk.ru",
+          "ok.ru",
+          "mail.ru",
+          "sberbank.ru",
+          "sber.ru",
+          "tbank.ru",
+          "tinkoff.ru",
+          "gosuslugi.ru",
+          "mos.ru",
+          "kinopoisk.ru",
+          "dzen.ru"
+        ],
+        "outbound": "direct"
+      }
+    ]
+  }
+}
