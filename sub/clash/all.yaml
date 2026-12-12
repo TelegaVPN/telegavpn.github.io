@@ -1,0 +1,1916 @@
+# Subscription by vpnkeys.me (https://vpnkeys.me/sub/clash/all)
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+proxies:
+    - flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #01 • VLESS (461ms)"
+      network: tcp
+      port: 8443
+      server: 196.198.111.213
+      servername: 6b128932-v4.cervantes.org.uk
+      tls: true
+      type: vless
+      udp: true
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+    - grpc-opts:
+        grpc-service-name: ""
+      name: "\U0001F6E1️ Белый список РФ #02 • VLESS (1087ms)"
+      network: grpc
+      port: 443
+      server: 144.31.171.1
+      servername: pl2.omgcloud.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F6E1️ Белый список РФ #03 • VLESS (184ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w
+        short-id: 4225256f
+      server: 3.16.49.81
+      servername: www.speedtest.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: a3277de0-392b-4a9d-baad-17e60cf159b4
+    - client-fingerprint: firefox
+      name: "\U0001F6E1️ Белый список РФ #04 • VLESS (662ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+        short-id: e1fe01eaac657173
+      server: 84.75.64.115
+      servername: 55661dt.nl9.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "✨ Для Gemini #01 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w
+        short-id: 4225256f
+      server: 3.16.49.81
+      servername: www.speedtest.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: a3277de0-392b-4a9d-baad-17e60cf159b4
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "✨ Для Gemini #02 • \U0001F1FA\U0001F1F8 [US] VLESS (1062ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+        short-id: ae003b493b7cb759
+      server: 82.148.230.249
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: 7d5abcd7d8a1
+      name: "✨ Для Gemini #03 • \U0001F1F3\U0001F1F1 [NL] VLESS (3200ms)"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+        short-id: 6d289ff0f47c0aac
+      server: 195.206.235.74
+      servername: 961ec0g.nl13.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "✨ Для Gemini #04 • \U0001F1E9\U0001F1EA [DE] VLESS (1385ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+        short-id: 29ec2393169cc890
+      server: 201.4.100.9
+      servername: betmenvpn.store
+      tls: true
+      type: vless
+      udp: true
+      uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+    - flow: xtls-rprx-vision
+      name: "▶️ Для YouTube #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+      network: tcp
+      port: 8443
+      server: 196.198.111.213
+      servername: 6b128932-v4.cervantes.org.uk
+      tls: true
+      type: vless
+      udp: true
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+    - grpc-opts:
+        grpc-service-name: ""
+      name: "▶️ Для YouTube #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+      network: grpc
+      port: 443
+      server: 144.31.171.1
+      servername: pl2.omgcloud.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "▶️ Для YouTube #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w
+        short-id: 4225256f
+      server: 3.16.49.81
+      servername: www.speedtest.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: a3277de0-392b-4a9d-baad-17e60cf159b4
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "▶️ Для YouTube #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs
+        short-id: 7a76f3c4b9dd
+      server: 152.53.236.22
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
+    - flow: xtls-rprx-vision
+      name: "\U0001F916 Для Claude & ChatGPT #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+      network: tcp
+      port: 8443
+      server: 196.198.111.213
+      servername: 6b128932-v4.cervantes.org.uk
+      tls: true
+      type: vless
+      udp: true
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+    - grpc-opts:
+        grpc-service-name: ""
+      name: "\U0001F916 Для Claude & ChatGPT #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+      network: grpc
+      port: 443
+      server: 144.31.171.1
+      servername: pl2.omgcloud.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F916 Для Claude & ChatGPT #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w
+        short-id: 4225256f
+      server: 3.16.49.81
+      servername: www.speedtest.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: a3277de0-392b-4a9d-baad-17e60cf159b4
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F916 Для Claude & ChatGPT #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs
+        short-id: 7a76f3c4b9dd
+      server: 152.53.236.22
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EA DE #03 • VLESS Reality (289ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs
+        short-id: 7a76f3c4b9dd
+      server: 152.53.236.22
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EA DE #04 • VLESS Reality (1575ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
+        short-id: 8a8fb1485bee7c6b
+      server: 151.241.173.112
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1EE FI #02 • VLESS Reality (1598ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+        short-id: 1b430b2d
+      server: 77.83.247.149
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1EE FI #03 • VLESS Reality (1963ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+        short-id: 2d68a3ea032368b8
+      server: 45.15.165.61
+      servername: fi.nepulsed.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: fab71197-5598-4a76-bbae-2fa987aee399
+    - client-fingerprint: firefox
+      name: "\U0001F1EB\U0001F1EE FI #04 • VLESS Reality (3469ms)"
+      network: xhttp
+      port: 8443
+      reality-opts:
+        public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+        short-id: ""
+      server: r8.pythonmakemigreat.wiki
+      servername: cdn.study.golangwikito.cfd
+      tls: true
+      type: vless
+      udp: true
+      uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    - flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8 US #01 • VLESS TLS (461ms)"
+      network: tcp
+      port: 8443
+      server: 196.198.111.213
+      servername: 6b128932-v4.cervantes.org.uk
+      tls: true
+      type: vless
+      udp: true
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8 US #02 • VLESS Reality (184ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w
+        short-id: 4225256f
+      server: 3.16.49.81
+      servername: www.speedtest.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: a3277de0-392b-4a9d-baad-17e60cf159b4
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8 US #03 • VLESS Reality (1062ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+        short-id: ae003b493b7cb759
+      server: 82.148.230.249
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8 US #04 • VLESS Reality (108ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+        short-id: d5f348390b201e86
+      server: 207.244.243.12
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+    - grpc-opts:
+        grpc-service-name: ""
+      name: "\U0001F1F5\U0001F1F1 PL #01 • VLESS TLS (1087ms)"
+      network: grpc
+      port: 443
+      server: 144.31.171.1
+      servername: pl2.omgcloud.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F5\U0001F1F1 PL #02 • VLESS Reality (2341ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+        short-id: fa3ea655619a3e78
+      server: 82.118.22.161
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F5\U0001F1F1 PL #03 • VLESS Reality (775ms)"
+      network: tcp
+      port: 8443
+      reality-opts:
+        public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+        short-id: 3cbc3d737fb9c4af
+      server: 83.243.86.215
+      servername: durov.sky-vault.top
+      tls: true
+      type: vless
+      udp: true
+      uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F5\U0001F1F1 PL #04 • VLESS Reality (1402ms)"
+      network: tcp
+      port: 8443
+      reality-opts:
+        public-key: CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A
+        short-id: 52c92aac1925af3b
+      server: 82.40.62.137
+      servername: pl.illusion-vpn.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: d7111544-b755-5ee9-9e1e-97faf99bc6a0
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1E6\U0001F1FA AU #01 • VLESS Reality (512ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24
+        short-id: d432fe14bbdc17f6
+      server: 51.161.204.242
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3c778768-d511-4221-8be3-3eba45640e9e
+    - client-fingerprint: firefox
+      name: "\U0001F1F3\U0001F1F1 NL #01 • VLESS Reality (662ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+        short-id: e1fe01eaac657173
+      server: 84.75.64.115
+      servername: 55661dt.nl9.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: 7d5abcd7d8a1
+      name: "\U0001F1F3\U0001F1F1 NL #02 • VLESS Reality (3200ms)"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+        short-id: 6d289ff0f47c0aac
+      server: 195.206.235.74
+      servername: 961ec0g.nl13.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1 NL #03 • VLESS Reality (1837ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+        short-id: b725584749527b07
+      server: 147.45.61.144
+      servername: s2.frenchymyrsep.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: 04812b68-47ad-48ee-b96d-ab9127679634
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1 NL #04 • VLESS Reality (3184ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s
+        short-id: 6f3332a09b0ab6d1
+      server: 213.165.39.134
+      servername: platform-api.max.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6a251a93-8eee-43b5-92ed-ecadedcfd0a8
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EC SG #01 • VLESS Reality (729ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+        short-id: 52cec7b7cc6880ad
+      server: 163.128.99.186
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EC SG #02 • VLESS Reality (1462ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+        short-id: f85930b7b7fd1b57
+      server: 163.128.98.245
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EC SG #03 • VLESS Reality (3299ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
+        short-id: b2efed6d157e7bb0
+      server: 5.34.177.164
+      servername: gateway.icloud.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EC SG #04 • VLESS Reality (1281ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+        short-id: 147ee475565ba91c
+      server: 163.128.98.104
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: grpc
+      name: "\U0001F1E6\U0001F1EA AE #01 • VLESS Reality (1061ms)"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
+        short-id: f3893dce87b95694
+      server: 31.59.169.173
+      servername: 31-59-169-173.sslip.io
+      tls: true
+      type: vless
+      udp: true
+      uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7 FR #01 • VLESS Reality (3948ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+        short-id: ""
+      server: 161.97.160.224
+      servername: passport.yandex.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7 FR #02 • VLESS Reality (3501ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+        short-id: ""
+      server: 104.164.82.74
+      servername: mother-earth.fyi
+      tls: true
+      type: vless
+      udp: true
+      uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EE\U0001F1F1 IL #01 • VLESS Reality (797ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+        short-id: a3a578ab
+      server: 185.95.231.156
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F0\U0001F1F7 KR #01 • VLESS Reality (1398ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+        short-id: ad9e6079
+      server: 8.220.198.29
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F0\U0001F1F7 KR #02 • VLESS Reality (893ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+        short-id: 9cab9354c40d5f68
+      server: w.fugui.us
+      servername: w.fugui.us
+      tls: true
+      type: vless
+      udp: true
+      uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+    - client-fingerprint: firefox
+      name: "\U0001F1EA\U0001F1EA EE #01 • VLESS Reality (1398ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+        short-id: e8295d03424ff37a
+      server: 153.56.229.81
+      servername: 4d4f0et.ee5.safetunn.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: 63752397-93b6-4508-960e-d02af372e220
+    - client-fingerprint: firefox
+      name: "\U0001F1EE\U0001F1F3 IN #01 • VLESS Reality (1549ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+        short-id: 6bdc8320
+      server: 178.212.35.198
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+    - name: "\U0001F1EE\U0001F1F3 IN #02 • VLESS TLS (1315ms)"
+      network: ws
+      port: 443
+      server: 13.140.74.242
+      servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+      tls: true
+      type: vless
+      udp: true
+      uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+      ws-opts:
+        headers:
+            Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+        path: /0175469f14317d82
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EE\U0001F1F9 IT #01 • VLESS Reality (863ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
+        short-id: cd6065902eea7a02
+      server: 82.118.16.187
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: dc2259c4-388e-4285-ba18-df619b6672b6
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EE\U0001F1F9 IT #02 • VLESS Reality (302ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+        short-id: 1e9a49dd374c1191
+      server: 82.118.16.189
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EE\U0001F1F9 IT #03 • VLESS Reality (1204ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 16iuH_WeFH3mHeP9hWuwkV5fleJA1fUbHJlZcEn_LFU
+        short-id: ""
+      server: 51.250.11.51
+      servername: addons.mozilla.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: 21b363ed-3cd9-4f18-ab55-5ac447cbb067
+    - client-fingerprint: firefox
+      name: "\U0001F1F8\U0001F1EA SE #01 • VLESS Reality (2752ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+        short-id: 5d790b096b251cd7
+      server: 153.56.228.241
+      servername: 6d0d3ct.se5.h1clayd.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EA SE #02 • VLESS Reality (1556ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE
+        short-id: 0ce2fa2646efd228
+      server: 37.228.117.66
+      servername: city-notes.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
+    - name: "\U0001F1F8\U0001F1EA SE #03 • VLESS TLS (546ms)"
+      network: ws
+      port: 443
+      server: 177.3.209.36
+      servername: se3.mmgse.dynv6.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+      ws-opts:
+        headers:
+            Host: se3.mmgse.dynv6.net
+        path: /ws-direct-se3
+    - client-fingerprint: firefox
+      name: "\U0001F1F0\U0001F1FF KZ #01 • VLESS Reality (2452ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+        short-id: "31"
+      server: 185.224.210.89
+      servername: google.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EF\U0001F1F5 JP #01 • VLESS Reality (1100ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+        short-id: 9b395e284c122848
+      server: 116.206.93.33
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+    - name: "\U0001F1EF\U0001F1F5 JP #02 • VLESS TLS (2263ms)"
+      network: ws
+      port: 8443
+      server: 154.12.53.59
+      servername: jp3.yohototo.top
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+      ws-opts:
+        headers:
+            Host: jp3.yohototo.top
+        path: /tyxyws
+    - grpc-opts:
+        grpc-service-name: v3-direct
+      name: "\U0001F1EF\U0001F1F5 JP #03 • VLESS TLS (4481ms)"
+      network: grpc
+      port: 443
+      server: 172.67.192.112
+      servername: sync.2ml.bid
+      tls: true
+      type: vless
+      udp: true
+      uuid: 8344360f-0349-4784-a19f-33fd92e89389
+    - client-fingerprint: firefox
+      name: "\U0001F1F7\U0001F1FA RU #01 • VLESS Reality [Белый список] (1348ms)"
+      network: xhttp
+      port: 443
+      reality-opts:
+        public-key: B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E
+        short-id: ""
+      server: 2.27.27.33
+      servername: pimg.mycdn.me
+      tls: true
+      type: vless
+      udp: true
+      uuid: 43948542-5c01-4fc3-bf42-e339e9ca3fbe
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F7\U0001F1FA RU #02 • VLESS Reality [Белый список] (1055ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+        short-id: ce4cd8d433634055
+      server: 85.208.86.249
+      servername: user-ru24.nfnpx.online
+      tls: true
+      type: vless
+      udp: true
+      uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+    - name: "\U0001F1F7\U0001F1FA RU #03 • VLESS TLS [Белый список] (1679ms)"
+      network: tcp
+      port: 443
+      server: 185.189.195.19
+      servername: ktbglppbcjbtwbwidu.fcloudservices.site
+      tls: true
+      type: vless
+      udp: true
+      uuid: 00000000-0000-0001-0000-000000000000
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F1\U0001F1FB LV #01 • VLESS Reality (1247ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
+        short-id: 5c256336e3b673fa
+      server: 195.123.213.28
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
+    - auth: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+      name: "\U0001F1F1\U0001F1FB LV #02 • HYSTERIA2 TLS (1438ms)"
+      password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+      port: 8443
+      server: 104.165.205.42
+      sni: speedtestmark.com
+      type: hysteria2
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1E8\U0001F1ED CH #01 • VLESS Reality (293ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+        short-id: 19253fae84102271
+      server: 45.90.59.15
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+    - client-fingerprint: firefox
+      name: "\U0001F1E8\U0001F1ED CH #02 • VLESS Reality (1345ms)"
+      network: xhttp
+      port: 443
+      reality-opts:
+        public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+        short-id: c898929c408fec52
+      server: e3b2d8x.ch1.h1clayd.click
+      servername: e3b2d8x.ch1.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    - client-fingerprint: firefox
+      name: "\U0001F1EC\U0001F1F7 GR #01 • VLESS Reality (936ms)"
+      network: tcp
+      port: 8443
+      reality-opts:
+        public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
+        short-id: 11fabcaec9235f38
+      server: 95.81.123.150
+      servername: make-academy.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+    - client-fingerprint: firefox
+      name: "\U0001F1F1\U0001F1F9 LT #01 • VLESS Reality (2496ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+        short-id: 0b7a02ad3ef5b4e3
+      server: 45.88.183.55
+      servername: bdc5a0t.lt3.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F1\U0001F1F9 LT #02 • VLESS Reality (3616ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs
+        short-id: d9128e746fe61e20
+      server: 78.159.246.34
+      servername: lts.xanka.best
+      tls: true
+      type: vless
+      udp: true
+      uuid: 0b110f66-791c-4cf3-8c7b-a47bec212848
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F7\U0001F1F4 RO #01 • VLESS Reality (2203ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
+        short-id: d06d78e974491b6e
+      server: 46.28.67.55
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1ED\U0001F1F0 HK #01 • VLESS Reality (466ms)"
+      network: tcp
+      port: 8443
+      reality-opts:
+        public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+        short-id: 0bf55f64
+      server: 8.217.1.203
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+    - name: "\U0001F1ED\U0001F1F0 HK #02 • TROJAN TLS (953ms)"
+      network: tcp
+      password: UX82473651
+      port: 443
+      server: 185.14.47.138
+      sni: peaceful-lamprey.otter826.click
+      type: trojan
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1ED\U0001F1F0 HK #03 • VMESS TLS (2302ms)"
+      network: ws
+      port: 443
+      server: 47.86.90.31
+      servername: bywxdhirqkjj8xaz.v.3dns.vip
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+      ws-opts:
+        headers:
+            Host: bywxdhirqkjj8xaz.v.3dns.vip
+        path: /ws-vmess
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1E8\U0001F1E6 CA #01 • VLESS Reality (606ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+        short-id: f98843107912e782
+      server: 209.200.246.148
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F9\U0001F1FC TW #01 • VLESS Reality (3247ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+        short-id: 67e88077ab331caa
+      server: 154.9.247.40
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EA\U0001F1F8 ES #01 • VLESS Reality (3861ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+        short-id: 0dfc23fe80778c00
+      server: 46.28.71.247
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 12c53e32-e589-47d6-b857-e4132294f767
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1E7\U0001F1EC BG #01 • VLESS Reality (1777ms)"
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+        short-id: 77bb0d07bddbc832
+      server: 195.123.226.21
+      servername: gateway.icloud.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6589c320-db68-43cd-a273-b46299bab355
+    - grpc-opts:
+        grpc-service-name: lqf494l6wg00q71y
+      name: "\U0001F1FF\U0001F1E6 ZA #01 • VLESS TLS (894ms)"
+      network: grpc
+      port: 443
+      server: 187.55.160.179
+      servername: alder-fen.cdn.cachefleet.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 64823d63-d6d6-4d49-8e21-980bf0a029e1
+    - name: "\U0001F1EC\U0001F1E7 GB #01 • VLESS TLS (2724ms)"
+      network: ws
+      port: 443
+      server: 51.20.160.11
+      servername: uk1.connectsuite.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+      ws-opts:
+        headers:
+            Host: uk1.connectsuite.org
+        path: /cdn-cgi/ws
+proxy-groups:
+    - name: PROXY
+      proxies:
+        - ⚡ АВТО-БАЛАНСИР (Все локации)
+        - "\U0001F6E1️ Белые списки РФ"
+        - ✨ Для Gemini
+        - ▶️ Для YouTube
+        - "\U0001F916 Для Claude & ChatGPT"
+        - "\U0001F30D ВЫБОР ЛОКАЦИИ"
+        - "\U0001F1E9\U0001F1EA DE • Авто-выбор"
+        - "\U0001F1EB\U0001F1EE FI • Авто-выбор"
+        - "\U0001F1FA\U0001F1F8 US • Авто-выбор"
+        - "\U0001F1F5\U0001F1F1 PL • Авто-выбор"
+        - "\U0001F1E6\U0001F1FA AU • Авто-выбор"
+        - "\U0001F1F3\U0001F1F1 NL • Авто-выбор"
+        - "\U0001F1F8\U0001F1EC SG • Авто-выбор"
+        - "\U0001F1E6\U0001F1EA AE • Авто-выбор"
+        - "\U0001F1EB\U0001F1F7 FR • Авто-выбор"
+        - "\U0001F1EE\U0001F1F1 IL • Авто-выбор"
+        - "\U0001F1F0\U0001F1F7 KR • Авто-выбор"
+        - "\U0001F1EA\U0001F1EA EE • Авто-выбор"
+        - "\U0001F1EE\U0001F1F3 IN • Авто-выбор"
+        - "\U0001F1EE\U0001F1F9 IT • Авто-выбор"
+        - "\U0001F1F8\U0001F1EA SE • Авто-выбор"
+        - "\U0001F1F0\U0001F1FF KZ • Авто-выбор"
+        - "\U0001F1EF\U0001F1F5 JP • Авто-выбор"
+        - "\U0001F1F7\U0001F1FA RU • Авто-выбор"
+        - "\U0001F1F1\U0001F1FB LV • Авто-выбор"
+        - "\U0001F1E8\U0001F1ED CH • Авто-выбор"
+        - "\U0001F1EC\U0001F1F7 GR • Авто-выбор"
+        - "\U0001F1F1\U0001F1F9 LT • Авто-выбор"
+        - "\U0001F1F7\U0001F1F4 RO • Авто-выбор"
+        - "\U0001F1ED\U0001F1F0 HK • Авто-выбор"
+        - "\U0001F1E8\U0001F1E6 CA • Авто-выбор"
+        - "\U0001F1F9\U0001F1FC TW • Авто-выбор"
+        - "\U0001F1EA\U0001F1F8 ES • Авто-выбор"
+        - "\U0001F1E7\U0001F1EC BG • Авто-выбор"
+        - "\U0001F1FF\U0001F1E6 ZA • Авто-выбор"
+        - "\U0001F1EC\U0001F1E7 GB • Авто-выбор"
+        - FALLBACK
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (461ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (1087ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (184ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (662ms)"
+        - "✨ Для Gemini #01 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "✨ Для Gemini #02 • \U0001F1FA\U0001F1F8 [US] VLESS (1062ms)"
+        - "✨ Для Gemini #03 • \U0001F1F3\U0001F1F1 [NL] VLESS (3200ms)"
+        - "✨ Для Gemini #04 • \U0001F1E9\U0001F1EA [DE] VLESS (1385ms)"
+        - "▶️ Для YouTube #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "▶️ Для YouTube #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "▶️ Для YouTube #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "▶️ Для YouTube #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+        - "\U0001F916 Для Claude & ChatGPT #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "\U0001F916 Для Claude & ChatGPT #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "\U0001F916 Для Claude & ChatGPT #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "\U0001F916 Для Claude & ChatGPT #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #03 • VLESS Reality (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #04 • VLESS Reality (1575ms)"
+        - "\U0001F1EB\U0001F1EE FI #02 • VLESS Reality (1598ms)"
+        - "\U0001F1EB\U0001F1EE FI #03 • VLESS Reality (1963ms)"
+        - "\U0001F1EB\U0001F1EE FI #04 • VLESS Reality (3469ms)"
+        - "\U0001F1FA\U0001F1F8 US #01 • VLESS TLS (461ms)"
+        - "\U0001F1FA\U0001F1F8 US #02 • VLESS Reality (184ms)"
+        - "\U0001F1FA\U0001F1F8 US #03 • VLESS Reality (1062ms)"
+        - "\U0001F1FA\U0001F1F8 US #04 • VLESS Reality (108ms)"
+        - "\U0001F1F5\U0001F1F1 PL #01 • VLESS TLS (1087ms)"
+        - "\U0001F1F5\U0001F1F1 PL #02 • VLESS Reality (2341ms)"
+        - "\U0001F1F5\U0001F1F1 PL #03 • VLESS Reality (775ms)"
+        - "\U0001F1F5\U0001F1F1 PL #04 • VLESS Reality (1402ms)"
+        - "\U0001F1E6\U0001F1FA AU #01 • VLESS Reality (512ms)"
+        - "\U0001F1F3\U0001F1F1 NL #01 • VLESS Reality (662ms)"
+        - "\U0001F1F3\U0001F1F1 NL #02 • VLESS Reality (3200ms)"
+        - "\U0001F1F3\U0001F1F1 NL #03 • VLESS Reality (1837ms)"
+        - "\U0001F1F3\U0001F1F1 NL #04 • VLESS Reality (3184ms)"
+        - "\U0001F1F8\U0001F1EC SG #01 • VLESS Reality (729ms)"
+        - "\U0001F1F8\U0001F1EC SG #02 • VLESS Reality (1462ms)"
+        - "\U0001F1F8\U0001F1EC SG #03 • VLESS Reality (3299ms)"
+        - "\U0001F1F8\U0001F1EC SG #04 • VLESS Reality (1281ms)"
+        - "\U0001F1E6\U0001F1EA AE #01 • VLESS Reality (1061ms)"
+        - "\U0001F1EB\U0001F1F7 FR #01 • VLESS Reality (3948ms)"
+        - "\U0001F1EB\U0001F1F7 FR #02 • VLESS Reality (3501ms)"
+        - "\U0001F1EE\U0001F1F1 IL #01 • VLESS Reality (797ms)"
+        - "\U0001F1F0\U0001F1F7 KR #01 • VLESS Reality (1398ms)"
+        - "\U0001F1F0\U0001F1F7 KR #02 • VLESS Reality (893ms)"
+        - "\U0001F1EA\U0001F1EA EE #01 • VLESS Reality (1398ms)"
+        - "\U0001F1EE\U0001F1F3 IN #01 • VLESS Reality (1549ms)"
+        - "\U0001F1EE\U0001F1F3 IN #02 • VLESS TLS (1315ms)"
+        - "\U0001F1EE\U0001F1F9 IT #01 • VLESS Reality (863ms)"
+        - "\U0001F1EE\U0001F1F9 IT #02 • VLESS Reality (302ms)"
+        - "\U0001F1EE\U0001F1F9 IT #03 • VLESS Reality (1204ms)"
+        - "\U0001F1F8\U0001F1EA SE #01 • VLESS Reality (2752ms)"
+        - "\U0001F1F8\U0001F1EA SE #02 • VLESS Reality (1556ms)"
+        - "\U0001F1F8\U0001F1EA SE #03 • VLESS TLS (546ms)"
+        - "\U0001F1F0\U0001F1FF KZ #01 • VLESS Reality (2452ms)"
+        - "\U0001F1EF\U0001F1F5 JP #01 • VLESS Reality (1100ms)"
+        - "\U0001F1EF\U0001F1F5 JP #02 • VLESS TLS (2263ms)"
+        - "\U0001F1EF\U0001F1F5 JP #03 • VLESS TLS (4481ms)"
+        - "\U0001F1F7\U0001F1FA RU #01 • VLESS Reality [Белый список] (1348ms)"
+        - "\U0001F1F7\U0001F1FA RU #02 • VLESS Reality [Белый список] (1055ms)"
+        - "\U0001F1F7\U0001F1FA RU #03 • VLESS TLS [Белый список] (1679ms)"
+        - "\U0001F1F1\U0001F1FB LV #01 • VLESS Reality (1247ms)"
+        - "\U0001F1F1\U0001F1FB LV #02 • HYSTERIA2 TLS (1438ms)"
+        - "\U0001F1E8\U0001F1ED CH #01 • VLESS Reality (293ms)"
+        - "\U0001F1E8\U0001F1ED CH #02 • VLESS Reality (1345ms)"
+        - "\U0001F1EC\U0001F1F7 GR #01 • VLESS Reality (936ms)"
+        - "\U0001F1F1\U0001F1F9 LT #01 • VLESS Reality (2496ms)"
+        - "\U0001F1F1\U0001F1F9 LT #02 • VLESS Reality (3616ms)"
+        - "\U0001F1F7\U0001F1F4 RO #01 • VLESS Reality (2203ms)"
+        - "\U0001F1ED\U0001F1F0 HK #01 • VLESS Reality (466ms)"
+        - "\U0001F1ED\U0001F1F0 HK #02 • TROJAN TLS (953ms)"
+        - "\U0001F1ED\U0001F1F0 HK #03 • VMESS TLS (2302ms)"
+        - "\U0001F1E8\U0001F1E6 CA #01 • VLESS Reality (606ms)"
+        - "\U0001F1F9\U0001F1FC TW #01 • VLESS Reality (3247ms)"
+        - "\U0001F1EA\U0001F1F8 ES #01 • VLESS Reality (3861ms)"
+        - "\U0001F1E7\U0001F1EC BG #01 • VLESS Reality (1777ms)"
+        - "\U0001F1FF\U0001F1E6 ZA #01 • VLESS TLS (894ms)"
+        - "\U0001F1EC\U0001F1E7 GB #01 • VLESS TLS (2724ms)"
+      type: select
+    - interval: 300
+      name: ⚡ АВТО-БАЛАНСИР (Все локации)
+      proxies:
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (461ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (1087ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (184ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (662ms)"
+        - "✨ Для Gemini #01 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "✨ Для Gemini #02 • \U0001F1FA\U0001F1F8 [US] VLESS (1062ms)"
+        - "✨ Для Gemini #03 • \U0001F1F3\U0001F1F1 [NL] VLESS (3200ms)"
+        - "✨ Для Gemini #04 • \U0001F1E9\U0001F1EA [DE] VLESS (1385ms)"
+        - "▶️ Для YouTube #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "▶️ Для YouTube #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "▶️ Для YouTube #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "▶️ Для YouTube #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+        - "\U0001F916 Для Claude & ChatGPT #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "\U0001F916 Для Claude & ChatGPT #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "\U0001F916 Для Claude & ChatGPT #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "\U0001F916 Для Claude & ChatGPT #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #03 • VLESS Reality (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #04 • VLESS Reality (1575ms)"
+        - "\U0001F1EB\U0001F1EE FI #02 • VLESS Reality (1598ms)"
+        - "\U0001F1EB\U0001F1EE FI #03 • VLESS Reality (1963ms)"
+        - "\U0001F1EB\U0001F1EE FI #04 • VLESS Reality (3469ms)"
+        - "\U0001F1FA\U0001F1F8 US #01 • VLESS TLS (461ms)"
+        - "\U0001F1FA\U0001F1F8 US #02 • VLESS Reality (184ms)"
+        - "\U0001F1FA\U0001F1F8 US #03 • VLESS Reality (1062ms)"
+        - "\U0001F1FA\U0001F1F8 US #04 • VLESS Reality (108ms)"
+        - "\U0001F1F5\U0001F1F1 PL #01 • VLESS TLS (1087ms)"
+        - "\U0001F1F5\U0001F1F1 PL #02 • VLESS Reality (2341ms)"
+        - "\U0001F1F5\U0001F1F1 PL #03 • VLESS Reality (775ms)"
+        - "\U0001F1F5\U0001F1F1 PL #04 • VLESS Reality (1402ms)"
+        - "\U0001F1E6\U0001F1FA AU #01 • VLESS Reality (512ms)"
+        - "\U0001F1F3\U0001F1F1 NL #01 • VLESS Reality (662ms)"
+        - "\U0001F1F3\U0001F1F1 NL #02 • VLESS Reality (3200ms)"
+        - "\U0001F1F3\U0001F1F1 NL #03 • VLESS Reality (1837ms)"
+        - "\U0001F1F3\U0001F1F1 NL #04 • VLESS Reality (3184ms)"
+        - "\U0001F1F8\U0001F1EC SG #01 • VLESS Reality (729ms)"
+        - "\U0001F1F8\U0001F1EC SG #02 • VLESS Reality (1462ms)"
+        - "\U0001F1F8\U0001F1EC SG #03 • VLESS Reality (3299ms)"
+        - "\U0001F1F8\U0001F1EC SG #04 • VLESS Reality (1281ms)"
+        - "\U0001F1E6\U0001F1EA AE #01 • VLESS Reality (1061ms)"
+        - "\U0001F1EB\U0001F1F7 FR #01 • VLESS Reality (3948ms)"
+        - "\U0001F1EB\U0001F1F7 FR #02 • VLESS Reality (3501ms)"
+        - "\U0001F1EE\U0001F1F1 IL #01 • VLESS Reality (797ms)"
+        - "\U0001F1F0\U0001F1F7 KR #01 • VLESS Reality (1398ms)"
+        - "\U0001F1F0\U0001F1F7 KR #02 • VLESS Reality (893ms)"
+        - "\U0001F1EA\U0001F1EA EE #01 • VLESS Reality (1398ms)"
+        - "\U0001F1EE\U0001F1F3 IN #01 • VLESS Reality (1549ms)"
+        - "\U0001F1EE\U0001F1F3 IN #02 • VLESS TLS (1315ms)"
+        - "\U0001F1EE\U0001F1F9 IT #01 • VLESS Reality (863ms)"
+        - "\U0001F1EE\U0001F1F9 IT #02 • VLESS Reality (302ms)"
+        - "\U0001F1EE\U0001F1F9 IT #03 • VLESS Reality (1204ms)"
+        - "\U0001F1F8\U0001F1EA SE #01 • VLESS Reality (2752ms)"
+        - "\U0001F1F8\U0001F1EA SE #02 • VLESS Reality (1556ms)"
+        - "\U0001F1F8\U0001F1EA SE #03 • VLESS TLS (546ms)"
+        - "\U0001F1F0\U0001F1FF KZ #01 • VLESS Reality (2452ms)"
+        - "\U0001F1EF\U0001F1F5 JP #01 • VLESS Reality (1100ms)"
+        - "\U0001F1EF\U0001F1F5 JP #02 • VLESS TLS (2263ms)"
+        - "\U0001F1EF\U0001F1F5 JP #03 • VLESS TLS (4481ms)"
+        - "\U0001F1F7\U0001F1FA RU #01 • VLESS Reality [Белый список] (1348ms)"
+        - "\U0001F1F7\U0001F1FA RU #02 • VLESS Reality [Белый список] (1055ms)"
+        - "\U0001F1F7\U0001F1FA RU #03 • VLESS TLS [Белый список] (1679ms)"
+        - "\U0001F1F1\U0001F1FB LV #01 • VLESS Reality (1247ms)"
+        - "\U0001F1F1\U0001F1FB LV #02 • HYSTERIA2 TLS (1438ms)"
+        - "\U0001F1E8\U0001F1ED CH #01 • VLESS Reality (293ms)"
+        - "\U0001F1E8\U0001F1ED CH #02 • VLESS Reality (1345ms)"
+        - "\U0001F1EC\U0001F1F7 GR #01 • VLESS Reality (936ms)"
+        - "\U0001F1F1\U0001F1F9 LT #01 • VLESS Reality (2496ms)"
+        - "\U0001F1F1\U0001F1F9 LT #02 • VLESS Reality (3616ms)"
+        - "\U0001F1F7\U0001F1F4 RO #01 • VLESS Reality (2203ms)"
+        - "\U0001F1ED\U0001F1F0 HK #01 • VLESS Reality (466ms)"
+        - "\U0001F1ED\U0001F1F0 HK #02 • TROJAN TLS (953ms)"
+        - "\U0001F1ED\U0001F1F0 HK #03 • VMESS TLS (2302ms)"
+        - "\U0001F1E8\U0001F1E6 CA #01 • VLESS Reality (606ms)"
+        - "\U0001F1F9\U0001F1FC TW #01 • VLESS Reality (3247ms)"
+        - "\U0001F1EA\U0001F1F8 ES #01 • VLESS Reality (3861ms)"
+        - "\U0001F1E7\U0001F1EC BG #01 • VLESS Reality (1777ms)"
+        - "\U0001F1FF\U0001F1E6 ZA #01 • VLESS TLS (894ms)"
+        - "\U0001F1EC\U0001F1E7 GB #01 • VLESS TLS (2724ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F6E1️ Белые списки РФ"
+      proxies:
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (461ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (1087ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (184ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (662ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: ✨ Для Gemini
+      proxies:
+        - "✨ Для Gemini #01 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "✨ Для Gemini #02 • \U0001F1FA\U0001F1F8 [US] VLESS (1062ms)"
+        - "✨ Для Gemini #03 • \U0001F1F3\U0001F1F1 [NL] VLESS (3200ms)"
+        - "✨ Для Gemini #04 • \U0001F1E9\U0001F1EA [DE] VLESS (1385ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: ▶️ Для YouTube
+      proxies:
+        - "▶️ Для YouTube #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "▶️ Для YouTube #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "▶️ Для YouTube #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "▶️ Для YouTube #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F916 Для Claude & ChatGPT"
+      proxies:
+        - "\U0001F916 Для Claude & ChatGPT #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "\U0001F916 Для Claude & ChatGPT #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "\U0001F916 Для Claude & ChatGPT #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "\U0001F916 Для Claude & ChatGPT #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - name: "\U0001F30D ВЫБОР ЛОКАЦИИ"
+      proxies:
+        - "\U0001F1E9\U0001F1EA DE • Авто-выбор"
+        - "\U0001F1EB\U0001F1EE FI • Авто-выбор"
+        - "\U0001F1FA\U0001F1F8 US • Авто-выбор"
+        - "\U0001F1F5\U0001F1F1 PL • Авто-выбор"
+        - "\U0001F1E6\U0001F1FA AU • Авто-выбор"
+        - "\U0001F1F3\U0001F1F1 NL • Авто-выбор"
+        - "\U0001F1F8\U0001F1EC SG • Авто-выбор"
+        - "\U0001F1E6\U0001F1EA AE • Авто-выбор"
+        - "\U0001F1EB\U0001F1F7 FR • Авто-выбор"
+        - "\U0001F1EE\U0001F1F1 IL • Авто-выбор"
+        - "\U0001F1F0\U0001F1F7 KR • Авто-выбор"
+        - "\U0001F1EA\U0001F1EA EE • Авто-выбор"
+        - "\U0001F1EE\U0001F1F3 IN • Авто-выбор"
+        - "\U0001F1EE\U0001F1F9 IT • Авто-выбор"
+        - "\U0001F1F8\U0001F1EA SE • Авто-выбор"
+        - "\U0001F1F0\U0001F1FF KZ • Авто-выбор"
+        - "\U0001F1EF\U0001F1F5 JP • Авто-выбор"
+        - "\U0001F1F7\U0001F1FA RU • Авто-выбор"
+        - "\U0001F1F1\U0001F1FB LV • Авто-выбор"
+        - "\U0001F1E8\U0001F1ED CH • Авто-выбор"
+        - "\U0001F1EC\U0001F1F7 GR • Авто-выбор"
+        - "\U0001F1F1\U0001F1F9 LT • Авто-выбор"
+        - "\U0001F1F7\U0001F1F4 RO • Авто-выбор"
+        - "\U0001F1ED\U0001F1F0 HK • Авто-выбор"
+        - "\U0001F1E8\U0001F1E6 CA • Авто-выбор"
+        - "\U0001F1F9\U0001F1FC TW • Авто-выбор"
+        - "\U0001F1EA\U0001F1F8 ES • Авто-выбор"
+        - "\U0001F1E7\U0001F1EC BG • Авто-выбор"
+        - "\U0001F1FF\U0001F1E6 ZA • Авто-выбор"
+        - "\U0001F1EC\U0001F1E7 GB • Авто-выбор"
+        - "\U0001F1E9\U0001F1EA DE • Балансир"
+        - "\U0001F1EB\U0001F1EE FI • Балансир"
+        - "\U0001F1FA\U0001F1F8 US • Балансир"
+        - "\U0001F1F5\U0001F1F1 PL • Балансир"
+        - "\U0001F1E6\U0001F1FA AU • Балансир"
+        - "\U0001F1F3\U0001F1F1 NL • Балансир"
+        - "\U0001F1F8\U0001F1EC SG • Балансир"
+        - "\U0001F1E6\U0001F1EA AE • Балансир"
+        - "\U0001F1EB\U0001F1F7 FR • Балансир"
+        - "\U0001F1EE\U0001F1F1 IL • Балансир"
+        - "\U0001F1F0\U0001F1F7 KR • Балансир"
+        - "\U0001F1EA\U0001F1EA EE • Балансир"
+        - "\U0001F1EE\U0001F1F3 IN • Балансир"
+        - "\U0001F1EE\U0001F1F9 IT • Балансир"
+        - "\U0001F1F8\U0001F1EA SE • Балансир"
+        - "\U0001F1F0\U0001F1FF KZ • Балансир"
+        - "\U0001F1EF\U0001F1F5 JP • Балансир"
+        - "\U0001F1F7\U0001F1FA RU • Балансир"
+        - "\U0001F1F1\U0001F1FB LV • Балансир"
+        - "\U0001F1E8\U0001F1ED CH • Балансир"
+        - "\U0001F1EC\U0001F1F7 GR • Балансир"
+        - "\U0001F1F1\U0001F1F9 LT • Балансир"
+        - "\U0001F1F7\U0001F1F4 RO • Балансир"
+        - "\U0001F1ED\U0001F1F0 HK • Балансир"
+        - "\U0001F1E8\U0001F1E6 CA • Балансир"
+        - "\U0001F1F9\U0001F1FC TW • Балансир"
+        - "\U0001F1EA\U0001F1F8 ES • Балансир"
+        - "\U0001F1E7\U0001F1EC BG • Балансир"
+        - "\U0001F1FF\U0001F1E6 ZA • Балансир"
+        - "\U0001F1EC\U0001F1E7 GB • Балансир"
+      type: select
+    - interval: 300
+      name: "\U0001F1E9\U0001F1EA DE • Авто-выбор"
+      proxies:
+        - "\U0001F1E9\U0001F1EA DE #03 • VLESS Reality (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #04 • VLESS Reality (1575ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E9\U0001F1EA DE • Балансир"
+      proxies:
+        - "\U0001F1E9\U0001F1EA DE #03 • VLESS Reality (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #04 • VLESS Reality (1575ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EB\U0001F1EE FI • Авто-выбор"
+      proxies:
+        - "\U0001F1EB\U0001F1EE FI #02 • VLESS Reality (1598ms)"
+        - "\U0001F1EB\U0001F1EE FI #03 • VLESS Reality (1963ms)"
+        - "\U0001F1EB\U0001F1EE FI #04 • VLESS Reality (3469ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EB\U0001F1EE FI • Балансир"
+      proxies:
+        - "\U0001F1EB\U0001F1EE FI #02 • VLESS Reality (1598ms)"
+        - "\U0001F1EB\U0001F1EE FI #03 • VLESS Reality (1963ms)"
+        - "\U0001F1EB\U0001F1EE FI #04 • VLESS Reality (3469ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1FA\U0001F1F8 US • Авто-выбор"
+      proxies:
+        - "\U0001F1FA\U0001F1F8 US #01 • VLESS TLS (461ms)"
+        - "\U0001F1FA\U0001F1F8 US #02 • VLESS Reality (184ms)"
+        - "\U0001F1FA\U0001F1F8 US #03 • VLESS Reality (1062ms)"
+        - "\U0001F1FA\U0001F1F8 US #04 • VLESS Reality (108ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1FA\U0001F1F8 US • Балансир"
+      proxies:
+        - "\U0001F1FA\U0001F1F8 US #01 • VLESS TLS (461ms)"
+        - "\U0001F1FA\U0001F1F8 US #02 • VLESS Reality (184ms)"
+        - "\U0001F1FA\U0001F1F8 US #03 • VLESS Reality (1062ms)"
+        - "\U0001F1FA\U0001F1F8 US #04 • VLESS Reality (108ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F5\U0001F1F1 PL • Авто-выбор"
+      proxies:
+        - "\U0001F1F5\U0001F1F1 PL #01 • VLESS TLS (1087ms)"
+        - "\U0001F1F5\U0001F1F1 PL #02 • VLESS Reality (2341ms)"
+        - "\U0001F1F5\U0001F1F1 PL #03 • VLESS Reality (775ms)"
+        - "\U0001F1F5\U0001F1F1 PL #04 • VLESS Reality (1402ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F5\U0001F1F1 PL • Балансир"
+      proxies:
+        - "\U0001F1F5\U0001F1F1 PL #01 • VLESS TLS (1087ms)"
+        - "\U0001F1F5\U0001F1F1 PL #02 • VLESS Reality (2341ms)"
+        - "\U0001F1F5\U0001F1F1 PL #03 • VLESS Reality (775ms)"
+        - "\U0001F1F5\U0001F1F1 PL #04 • VLESS Reality (1402ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E6\U0001F1FA AU • Авто-выбор"
+      proxies:
+        - "\U0001F1E6\U0001F1FA AU #01 • VLESS Reality (512ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E6\U0001F1FA AU • Балансир"
+      proxies:
+        - "\U0001F1E6\U0001F1FA AU #01 • VLESS Reality (512ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F3\U0001F1F1 NL • Авто-выбор"
+      proxies:
+        - "\U0001F1F3\U0001F1F1 NL #01 • VLESS Reality (662ms)"
+        - "\U0001F1F3\U0001F1F1 NL #02 • VLESS Reality (3200ms)"
+        - "\U0001F1F3\U0001F1F1 NL #03 • VLESS Reality (1837ms)"
+        - "\U0001F1F3\U0001F1F1 NL #04 • VLESS Reality (3184ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F3\U0001F1F1 NL • Балансир"
+      proxies:
+        - "\U0001F1F3\U0001F1F1 NL #01 • VLESS Reality (662ms)"
+        - "\U0001F1F3\U0001F1F1 NL #02 • VLESS Reality (3200ms)"
+        - "\U0001F1F3\U0001F1F1 NL #03 • VLESS Reality (1837ms)"
+        - "\U0001F1F3\U0001F1F1 NL #04 • VLESS Reality (3184ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F8\U0001F1EC SG • Авто-выбор"
+      proxies:
+        - "\U0001F1F8\U0001F1EC SG #01 • VLESS Reality (729ms)"
+        - "\U0001F1F8\U0001F1EC SG #02 • VLESS Reality (1462ms)"
+        - "\U0001F1F8\U0001F1EC SG #03 • VLESS Reality (3299ms)"
+        - "\U0001F1F8\U0001F1EC SG #04 • VLESS Reality (1281ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F8\U0001F1EC SG • Балансир"
+      proxies:
+        - "\U0001F1F8\U0001F1EC SG #01 • VLESS Reality (729ms)"
+        - "\U0001F1F8\U0001F1EC SG #02 • VLESS Reality (1462ms)"
+        - "\U0001F1F8\U0001F1EC SG #03 • VLESS Reality (3299ms)"
+        - "\U0001F1F8\U0001F1EC SG #04 • VLESS Reality (1281ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E6\U0001F1EA AE • Авто-выбор"
+      proxies:
+        - "\U0001F1E6\U0001F1EA AE #01 • VLESS Reality (1061ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E6\U0001F1EA AE • Балансир"
+      proxies:
+        - "\U0001F1E6\U0001F1EA AE #01 • VLESS Reality (1061ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EB\U0001F1F7 FR • Авто-выбор"
+      proxies:
+        - "\U0001F1EB\U0001F1F7 FR #01 • VLESS Reality (3948ms)"
+        - "\U0001F1EB\U0001F1F7 FR #02 • VLESS Reality (3501ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EB\U0001F1F7 FR • Балансир"
+      proxies:
+        - "\U0001F1EB\U0001F1F7 FR #01 • VLESS Reality (3948ms)"
+        - "\U0001F1EB\U0001F1F7 FR #02 • VLESS Reality (3501ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EE\U0001F1F1 IL • Авто-выбор"
+      proxies:
+        - "\U0001F1EE\U0001F1F1 IL #01 • VLESS Reality (797ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EE\U0001F1F1 IL • Балансир"
+      proxies:
+        - "\U0001F1EE\U0001F1F1 IL #01 • VLESS Reality (797ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F0\U0001F1F7 KR • Авто-выбор"
+      proxies:
+        - "\U0001F1F0\U0001F1F7 KR #01 • VLESS Reality (1398ms)"
+        - "\U0001F1F0\U0001F1F7 KR #02 • VLESS Reality (893ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F0\U0001F1F7 KR • Балансир"
+      proxies:
+        - "\U0001F1F0\U0001F1F7 KR #01 • VLESS Reality (1398ms)"
+        - "\U0001F1F0\U0001F1F7 KR #02 • VLESS Reality (893ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EA\U0001F1EA EE • Авто-выбор"
+      proxies:
+        - "\U0001F1EA\U0001F1EA EE #01 • VLESS Reality (1398ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EA\U0001F1EA EE • Балансир"
+      proxies:
+        - "\U0001F1EA\U0001F1EA EE #01 • VLESS Reality (1398ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EE\U0001F1F3 IN • Авто-выбор"
+      proxies:
+        - "\U0001F1EE\U0001F1F3 IN #01 • VLESS Reality (1549ms)"
+        - "\U0001F1EE\U0001F1F3 IN #02 • VLESS TLS (1315ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EE\U0001F1F3 IN • Балансир"
+      proxies:
+        - "\U0001F1EE\U0001F1F3 IN #01 • VLESS Reality (1549ms)"
+        - "\U0001F1EE\U0001F1F3 IN #02 • VLESS TLS (1315ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EE\U0001F1F9 IT • Авто-выбор"
+      proxies:
+        - "\U0001F1EE\U0001F1F9 IT #01 • VLESS Reality (863ms)"
+        - "\U0001F1EE\U0001F1F9 IT #02 • VLESS Reality (302ms)"
+        - "\U0001F1EE\U0001F1F9 IT #03 • VLESS Reality (1204ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EE\U0001F1F9 IT • Балансир"
+      proxies:
+        - "\U0001F1EE\U0001F1F9 IT #01 • VLESS Reality (863ms)"
+        - "\U0001F1EE\U0001F1F9 IT #02 • VLESS Reality (302ms)"
+        - "\U0001F1EE\U0001F1F9 IT #03 • VLESS Reality (1204ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F8\U0001F1EA SE • Авто-выбор"
+      proxies:
+        - "\U0001F1F8\U0001F1EA SE #01 • VLESS Reality (2752ms)"
+        - "\U0001F1F8\U0001F1EA SE #02 • VLESS Reality (1556ms)"
+        - "\U0001F1F8\U0001F1EA SE #03 • VLESS TLS (546ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F8\U0001F1EA SE • Балансир"
+      proxies:
+        - "\U0001F1F8\U0001F1EA SE #01 • VLESS Reality (2752ms)"
+        - "\U0001F1F8\U0001F1EA SE #02 • VLESS Reality (1556ms)"
+        - "\U0001F1F8\U0001F1EA SE #03 • VLESS TLS (546ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F0\U0001F1FF KZ • Авто-выбор"
+      proxies:
+        - "\U0001F1F0\U0001F1FF KZ #01 • VLESS Reality (2452ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F0\U0001F1FF KZ • Балансир"
+      proxies:
+        - "\U0001F1F0\U0001F1FF KZ #01 • VLESS Reality (2452ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EF\U0001F1F5 JP • Авто-выбор"
+      proxies:
+        - "\U0001F1EF\U0001F1F5 JP #01 • VLESS Reality (1100ms)"
+        - "\U0001F1EF\U0001F1F5 JP #02 • VLESS TLS (2263ms)"
+        - "\U0001F1EF\U0001F1F5 JP #03 • VLESS TLS (4481ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EF\U0001F1F5 JP • Балансир"
+      proxies:
+        - "\U0001F1EF\U0001F1F5 JP #01 • VLESS Reality (1100ms)"
+        - "\U0001F1EF\U0001F1F5 JP #02 • VLESS TLS (2263ms)"
+        - "\U0001F1EF\U0001F1F5 JP #03 • VLESS TLS (4481ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F7\U0001F1FA RU • Авто-выбор"
+      proxies:
+        - "\U0001F1F7\U0001F1FA RU #01 • VLESS Reality [Белый список] (1348ms)"
+        - "\U0001F1F7\U0001F1FA RU #02 • VLESS Reality [Белый список] (1055ms)"
+        - "\U0001F1F7\U0001F1FA RU #03 • VLESS TLS [Белый список] (1679ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F7\U0001F1FA RU • Балансир"
+      proxies:
+        - "\U0001F1F7\U0001F1FA RU #01 • VLESS Reality [Белый список] (1348ms)"
+        - "\U0001F1F7\U0001F1FA RU #02 • VLESS Reality [Белый список] (1055ms)"
+        - "\U0001F1F7\U0001F1FA RU #03 • VLESS TLS [Белый список] (1679ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F1\U0001F1FB LV • Авто-выбор"
+      proxies:
+        - "\U0001F1F1\U0001F1FB LV #01 • VLESS Reality (1247ms)"
+        - "\U0001F1F1\U0001F1FB LV #02 • HYSTERIA2 TLS (1438ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F1\U0001F1FB LV • Балансир"
+      proxies:
+        - "\U0001F1F1\U0001F1FB LV #01 • VLESS Reality (1247ms)"
+        - "\U0001F1F1\U0001F1FB LV #02 • HYSTERIA2 TLS (1438ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E8\U0001F1ED CH • Авто-выбор"
+      proxies:
+        - "\U0001F1E8\U0001F1ED CH #01 • VLESS Reality (293ms)"
+        - "\U0001F1E8\U0001F1ED CH #02 • VLESS Reality (1345ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E8\U0001F1ED CH • Балансир"
+      proxies:
+        - "\U0001F1E8\U0001F1ED CH #01 • VLESS Reality (293ms)"
+        - "\U0001F1E8\U0001F1ED CH #02 • VLESS Reality (1345ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EC\U0001F1F7 GR • Авто-выбор"
+      proxies:
+        - "\U0001F1EC\U0001F1F7 GR #01 • VLESS Reality (936ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EC\U0001F1F7 GR • Балансир"
+      proxies:
+        - "\U0001F1EC\U0001F1F7 GR #01 • VLESS Reality (936ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F1\U0001F1F9 LT • Авто-выбор"
+      proxies:
+        - "\U0001F1F1\U0001F1F9 LT #01 • VLESS Reality (2496ms)"
+        - "\U0001F1F1\U0001F1F9 LT #02 • VLESS Reality (3616ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F1\U0001F1F9 LT • Балансир"
+      proxies:
+        - "\U0001F1F1\U0001F1F9 LT #01 • VLESS Reality (2496ms)"
+        - "\U0001F1F1\U0001F1F9 LT #02 • VLESS Reality (3616ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F7\U0001F1F4 RO • Авто-выбор"
+      proxies:
+        - "\U0001F1F7\U0001F1F4 RO #01 • VLESS Reality (2203ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F7\U0001F1F4 RO • Балансир"
+      proxies:
+        - "\U0001F1F7\U0001F1F4 RO #01 • VLESS Reality (2203ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1ED\U0001F1F0 HK • Авто-выбор"
+      proxies:
+        - "\U0001F1ED\U0001F1F0 HK #01 • VLESS Reality (466ms)"
+        - "\U0001F1ED\U0001F1F0 HK #02 • TROJAN TLS (953ms)"
+        - "\U0001F1ED\U0001F1F0 HK #03 • VMESS TLS (2302ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1ED\U0001F1F0 HK • Балансир"
+      proxies:
+        - "\U0001F1ED\U0001F1F0 HK #01 • VLESS Reality (466ms)"
+        - "\U0001F1ED\U0001F1F0 HK #02 • TROJAN TLS (953ms)"
+        - "\U0001F1ED\U0001F1F0 HK #03 • VMESS TLS (2302ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E8\U0001F1E6 CA • Авто-выбор"
+      proxies:
+        - "\U0001F1E8\U0001F1E6 CA #01 • VLESS Reality (606ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E8\U0001F1E6 CA • Балансир"
+      proxies:
+        - "\U0001F1E8\U0001F1E6 CA #01 • VLESS Reality (606ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F9\U0001F1FC TW • Авто-выбор"
+      proxies:
+        - "\U0001F1F9\U0001F1FC TW #01 • VLESS Reality (3247ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1F9\U0001F1FC TW • Балансир"
+      proxies:
+        - "\U0001F1F9\U0001F1FC TW #01 • VLESS Reality (3247ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EA\U0001F1F8 ES • Авто-выбор"
+      proxies:
+        - "\U0001F1EA\U0001F1F8 ES #01 • VLESS Reality (3861ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EA\U0001F1F8 ES • Балансир"
+      proxies:
+        - "\U0001F1EA\U0001F1F8 ES #01 • VLESS Reality (3861ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E7\U0001F1EC BG • Авто-выбор"
+      proxies:
+        - "\U0001F1E7\U0001F1EC BG #01 • VLESS Reality (1777ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1E7\U0001F1EC BG • Балансир"
+      proxies:
+        - "\U0001F1E7\U0001F1EC BG #01 • VLESS Reality (1777ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1FF\U0001F1E6 ZA • Авто-выбор"
+      proxies:
+        - "\U0001F1FF\U0001F1E6 ZA #01 • VLESS TLS (894ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1FF\U0001F1E6 ZA • Балансир"
+      proxies:
+        - "\U0001F1FF\U0001F1E6 ZA #01 • VLESS TLS (894ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EC\U0001F1E7 GB • Авто-выбор"
+      proxies:
+        - "\U0001F1EC\U0001F1E7 GB #01 • VLESS TLS (2724ms)"
+      tolerance: 50
+      type: url-test
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: "\U0001F1EC\U0001F1E7 GB • Балансир"
+      proxies:
+        - "\U0001F1EC\U0001F1E7 GB #01 • VLESS TLS (2724ms)"
+      strategy: consistent-hashing
+      type: load-balance
+      url: http://cp.cloudflare.com/generate_204
+    - interval: 300
+      name: FALLBACK
+      proxies:
+        - "\U0001F6E1️ Белый список РФ #01 • VLESS (461ms)"
+        - "\U0001F6E1️ Белый список РФ #02 • VLESS (1087ms)"
+        - "\U0001F6E1️ Белый список РФ #03 • VLESS (184ms)"
+        - "\U0001F6E1️ Белый список РФ #04 • VLESS (662ms)"
+        - "✨ Для Gemini #01 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "✨ Для Gemini #02 • \U0001F1FA\U0001F1F8 [US] VLESS (1062ms)"
+        - "✨ Для Gemini #03 • \U0001F1F3\U0001F1F1 [NL] VLESS (3200ms)"
+        - "✨ Для Gemini #04 • \U0001F1E9\U0001F1EA [DE] VLESS (1385ms)"
+        - "▶️ Для YouTube #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "▶️ Для YouTube #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "▶️ Для YouTube #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "▶️ Для YouTube #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+        - "\U0001F916 Для Claude & ChatGPT #01 • \U0001F1FA\U0001F1F8 [US] VLESS (461ms)"
+        - "\U0001F916 Для Claude & ChatGPT #02 • \U0001F1F5\U0001F1F1 [PL] VLESS (1087ms)"
+        - "\U0001F916 Для Claude & ChatGPT #03 • \U0001F1FA\U0001F1F8 [US] VLESS (184ms)"
+        - "\U0001F916 Для Claude & ChatGPT #04 • \U0001F1E9\U0001F1EA [DE] VLESS (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #03 • VLESS Reality (289ms)"
+        - "\U0001F1E9\U0001F1EA DE #04 • VLESS Reality (1575ms)"
+        - "\U0001F1EB\U0001F1EE FI #02 • VLESS Reality (1598ms)"
+        - "\U0001F1EB\U0001F1EE FI #03 • VLESS Reality (1963ms)"
+        - "\U0001F1EB\U0001F1EE FI #04 • VLESS Reality (3469ms)"
+        - "\U0001F1FA\U0001F1F8 US #01 • VLESS TLS (461ms)"
+        - "\U0001F1FA\U0001F1F8 US #02 • VLESS Reality (184ms)"
+        - "\U0001F1FA\U0001F1F8 US #03 • VLESS Reality (1062ms)"
+        - "\U0001F1FA\U0001F1F8 US #04 • VLESS Reality (108ms)"
+        - "\U0001F1F5\U0001F1F1 PL #01 • VLESS TLS (1087ms)"
+        - "\U0001F1F5\U0001F1F1 PL #02 • VLESS Reality (2341ms)"
+        - "\U0001F1F5\U0001F1F1 PL #03 • VLESS Reality (775ms)"
+        - "\U0001F1F5\U0001F1F1 PL #04 • VLESS Reality (1402ms)"
+        - "\U0001F1E6\U0001F1FA AU #01 • VLESS Reality (512ms)"
+        - "\U0001F1F3\U0001F1F1 NL #01 • VLESS Reality (662ms)"
+        - "\U0001F1F3\U0001F1F1 NL #02 • VLESS Reality (3200ms)"
+        - "\U0001F1F3\U0001F1F1 NL #03 • VLESS Reality (1837ms)"
+        - "\U0001F1F3\U0001F1F1 NL #04 • VLESS Reality (3184ms)"
+        - "\U0001F1F8\U0001F1EC SG #01 • VLESS Reality (729ms)"
+        - "\U0001F1F8\U0001F1EC SG #02 • VLESS Reality (1462ms)"
+        - "\U0001F1F8\U0001F1EC SG #03 • VLESS Reality (3299ms)"
+        - "\U0001F1F8\U0001F1EC SG #04 • VLESS Reality (1281ms)"
+        - "\U0001F1E6\U0001F1EA AE #01 • VLESS Reality (1061ms)"
+        - "\U0001F1EB\U0001F1F7 FR #01 • VLESS Reality (3948ms)"
+        - "\U0001F1EB\U0001F1F7 FR #02 • VLESS Reality (3501ms)"
+        - "\U0001F1EE\U0001F1F1 IL #01 • VLESS Reality (797ms)"
+        - "\U0001F1F0\U0001F1F7 KR #01 • VLESS Reality (1398ms)"
+        - "\U0001F1F0\U0001F1F7 KR #02 • VLESS Reality (893ms)"
+        - "\U0001F1EA\U0001F1EA EE #01 • VLESS Reality (1398ms)"
+        - "\U0001F1EE\U0001F1F3 IN #01 • VLESS Reality (1549ms)"
+        - "\U0001F1EE\U0001F1F3 IN #02 • VLESS TLS (1315ms)"
+        - "\U0001F1EE\U0001F1F9 IT #01 • VLESS Reality (863ms)"
+        - "\U0001F1EE\U0001F1F9 IT #02 • VLESS Reality (302ms)"
+        - "\U0001F1EE\U0001F1F9 IT #03 • VLESS Reality (1204ms)"
+        - "\U0001F1F8\U0001F1EA SE #01 • VLESS Reality (2752ms)"
+        - "\U0001F1F8\U0001F1EA SE #02 • VLESS Reality (1556ms)"
+        - "\U0001F1F8\U0001F1EA SE #03 • VLESS TLS (546ms)"
+        - "\U0001F1F0\U0001F1FF KZ #01 • VLESS Reality (2452ms)"
+        - "\U0001F1EF\U0001F1F5 JP #01 • VLESS Reality (1100ms)"
+        - "\U0001F1EF\U0001F1F5 JP #02 • VLESS TLS (2263ms)"
+        - "\U0001F1EF\U0001F1F5 JP #03 • VLESS TLS (4481ms)"
+        - "\U0001F1F7\U0001F1FA RU #01 • VLESS Reality [Белый список] (1348ms)"
+        - "\U0001F1F7\U0001F1FA RU #02 • VLESS Reality [Белый список] (1055ms)"
+        - "\U0001F1F7\U0001F1FA RU #03 • VLESS TLS [Белый список] (1679ms)"
+        - "\U0001F1F1\U0001F1FB LV #01 • VLESS Reality (1247ms)"
+        - "\U0001F1F1\U0001F1FB LV #02 • HYSTERIA2 TLS (1438ms)"
+        - "\U0001F1E8\U0001F1ED CH #01 • VLESS Reality (293ms)"
+        - "\U0001F1E8\U0001F1ED CH #02 • VLESS Reality (1345ms)"
+        - "\U0001F1EC\U0001F1F7 GR #01 • VLESS Reality (936ms)"
+        - "\U0001F1F1\U0001F1F9 LT #01 • VLESS Reality (2496ms)"
+        - "\U0001F1F1\U0001F1F9 LT #02 • VLESS Reality (3616ms)"
+        - "\U0001F1F7\U0001F1F4 RO #01 • VLESS Reality (2203ms)"
+        - "\U0001F1ED\U0001F1F0 HK #01 • VLESS Reality (466ms)"
+        - "\U0001F1ED\U0001F1F0 HK #02 • TROJAN TLS (953ms)"
+        - "\U0001F1ED\U0001F1F0 HK #03 • VMESS TLS (2302ms)"
+        - "\U0001F1E8\U0001F1E6 CA #01 • VLESS Reality (606ms)"
+        - "\U0001F1F9\U0001F1FC TW #01 • VLESS Reality (3247ms)"
+        - "\U0001F1EA\U0001F1F8 ES #01 • VLESS Reality (3861ms)"
+        - "\U0001F1E7\U0001F1EC BG #01 • VLESS Reality (1777ms)"
+        - "\U0001F1FF\U0001F1E6 ZA #01 • VLESS TLS (894ms)"
+        - "\U0001F1EC\U0001F1E7 GB #01 • VLESS TLS (2724ms)"
+      type: fallback
+      url: http://cp.cloudflare.com/generate_204
+rules:
+    - DOMAIN-SUFFIX,googlevideo.com,▶️ Для YouTube
+    - DOMAIN-KEYWORD,youtube,▶️ Для YouTube
+    - DOMAIN-SUFFIX,ytimg.com,▶️ Для YouTube
+    - DOMAIN-KEYWORD,gemini,✨ Для Gemini
+    - DOMAIN-SUFFIX,aistudio.google.com,✨ Для Gemini
+    - "DOMAIN-SUFFIX,openai.com,\U0001F916 Для Claude & ChatGPT"
+    - "DOMAIN-SUFFIX,chatgpt.com,\U0001F916 Для Claude & ChatGPT"
+    - "DOMAIN-SUFFIX,oaistatic.com,\U0001F916 Для Claude & ChatGPT"
+    - "DOMAIN-SUFFIX,oaiusercontent.com,\U0001F916 Для Claude & ChatGPT"
+    - "DOMAIN-SUFFIX,anthropic.com,\U0001F916 Для Claude & ChatGPT"
+    - "DOMAIN-SUFFIX,claude.ai,\U0001F916 Для Claude & ChatGPT"
+    - DOMAIN-SUFFIX,ru,DIRECT
+    - DOMAIN-SUFFIX,su,DIRECT
+    - DOMAIN-SUFFIX,xn--p1ai,DIRECT
+    - DOMAIN-KEYWORD,yandex,DIRECT
+    - DOMAIN-KEYWORD,vk,DIRECT
+    - DOMAIN-KEYWORD,sberbank,DIRECT
+    - DOMAIN-KEYWORD,tbank,DIRECT
+    - DOMAIN-KEYWORD,gosuslugi,DIRECT
+    - DOMAIN-KEYWORD,mos,DIRECT
+    - DOMAIN-KEYWORD,kinopoisk,DIRECT
+    - GEOIP,RU,DIRECT
+    - GEOIP,private,DIRECT,no-resolve
+    - MATCH,PROXY
